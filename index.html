@@ -1,0 +1,2042 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Jingyuan industrial filtration systems for diesel, lubricating oil, fuel storage, high-flow transfer, mobile field operations, and difficult fluids." />
+    <title>Jingyuan Industrial Filtration Systems</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: { navy: "#080808", ink: "#111111", steel: "#5d666a", line: "#d8dee6", fog: "#f5f6f6", accent: "#ff0000", blue: "#0000ff", copper: "#5d666a" },
+            fontFamily: { sans: ["Inter", "ui-sans-serif", "system-ui", "Arial"], mono: ["Roboto Mono", "ui-monospace", "SFMono-Regular"] },
+            boxShadow: { industrial: "0 24px 70px rgba(7, 21, 37, 0.14)" }
+          }
+        }
+      };
+    </script>
+    <style>html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f5f6f6;
+  color: #111111;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(255, 0, 0, 0.14);
+}
+
+.technical-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+.image-fallback {
+  background:
+    linear-gradient(135deg, rgba(8, 8, 8, 0.88), rgba(93, 102, 106, 0.72)),
+    repeating-linear-gradient(90deg, rgba(255,255,255,0.08) 0 1px, transparent 1px 18px),
+    linear-gradient(135deg, #263747, #6b7b8c);
+}
+
+.card-line {
+  position: relative;
+}
+
+.card-line::before {
+  background: linear-gradient(180deg, #ff0000, rgba(255, 0, 0, 0));
+  content: "";
+  height: 52px;
+  left: 0;
+  position: absolute;
+  top: 22px;
+  width: 3px;
+}
+
+.skip-link {
+  left: -999px;
+  position: absolute;
+  top: 10px;
+}
+
+.skip-link:focus {
+  background: white;
+  left: 10px;
+  padding: 10px;
+  z-index: 100;
+}
+</style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script>
+const { useState, useEffect, useMemo } = React;
+function IconBase({ size = 20, className = "", children }) {
+  return React.createElement("svg", {
+    className,
+    width: size,
+    height: size,
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: 2,
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+    "aria-hidden": "true"
+  }, children);
+}
+const ArrowRight = (props) => React.createElement(IconBase, props, [
+  React.createElement("path", { key: "a", d: "M5 12h14 M13 5l7 7-7 7" })
+]);
+const Factory = (props) => React.createElement(IconBase, props, [
+  React.createElement("path", { key: "a", d: "M3 21h18 M5 21V9l5 3V9l5 3V7h4v14 M8 17h1 M13 17h1 M18 17h1" })
+]);
+const Gauge = (props) => React.createElement(IconBase, props, [
+  React.createElement("path", { key: "a", d: "M12 14l4-4 M4 14a8 8 0 1 1 16 0 M6 18h12" })
+]);
+const Layers = (props) => React.createElement(IconBase, props, [
+  React.createElement("path", { key: "a", d: "M12 3l9 5-9 5-9-5 9-5 M3 12l9 5 9-5 M3 16l9 5 9-5" })
+]);
+const ShieldCheck = (props) => React.createElement(IconBase, props, [
+  React.createElement("path", { key: "a", d: "M20 6L9 17l-5-5 M12 2l8 4v6c0 5-3 8-8 10-5-2-8-5-8-10V6l8-4" })
+]);
+const Menu = (props) => React.createElement(IconBase, props, [
+  React.createElement("path", { key: "a", d: "M4 6h16 M4 12h16 M4 18h16" })
+]);
+const X = (props) => React.createElement(IconBase, props, [
+  React.createElement("path", { key: "a", d: "M18 6L6 18 M6 6l12 12" })
+]);
+
+
+/* src/utils/assets.js */
+function assetPath(path) {
+  if (!path) return path;
+  if (typeof window !== "undefined" && window.location.protocol === "file:" && path.startsWith("/images/")) {
+    return `./public${path}`;
+  }
+  return path;
+}
+
+/* src/data/importedCaseStudies.js */
+const importedCaseStudies = [{
+  "title": "Roadheader Protection with Polymer Rigid Membrane",
+  "slug": "roadheader-protection-with-polymer-rigid-membrane",
+  "industry": "Mining, Construction & Field Service",
+  "application": "Hydraulic Oil (Coal Mining)",
+  "fluid": "Hydraulic Oil (Coal Mining)",
+  "system": "Custom Jingyuan filtration system",
+  "image": "/images/industries/mining-construction.jpg",
+  "background": "Roadheader Protection with Polymer Rigid Membrane",
+  "challenge": "Hydraulic Oil (Coal Mining) application using Custom Jingyuan filtration system for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "75% reduction in hydraulic valve jams"], ["Result 2", "", "4x extension of hydraulic oil life"], ["Result 3", "", "Rigid Membrane Technology for high stability"]],
+  "impact": "75% reduction in hydraulic valve jams; 4x extension of hydraulic oil life; Rigid Membrane Technology for high stability"
+}, {
+  "title": "JY-G100 Mobile Purification for Diversified Industrial Oils",
+  "slug": "jy-g100-mobile-purification-for-diversified-industrial-oils",
+  "industry": "Mining, Construction & Field Service",
+  "application": "Industrial Oil",
+  "fluid": "Industrial Oil",
+  "system": "JY-G100",
+  "image": "/images/industries/mining-construction.jpg",
+  "background": "JY-G100 Mobile Purification for Diversified Industrial Oils",
+  "challenge": "Industrial Oil application using JY-G100 for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Extended oil service life by 300%"], ["Result 2", "", "Reduced hydraulic component failure by 65%"], ["Result 3", "", "Variable flow (10-40 L"]],
+  "impact": "Extended oil service life by 300%; Reduced hydraulic component failure by 65%; Variable flow (10-40 L"
+}, {
+  "title": "Heavy-Duty Mining Fleet - Myanmar",
+  "slug": "heavy-duty-mining-fleet-myanmar",
+  "industry": "Mining, Construction & Field Service",
+  "application": "On-Board Diesel Protection",
+  "fluid": "On-Board Diesel Protection",
+  "system": "JY-210",
+  "image": "/images/industries/mining-construction.jpg",
+  "background": "Heavy-Duty Mining Fleet - Myanmar",
+  "challenge": "On-Board Diesel Protection application using JY-210 for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Engine Protection ROI > 300%"], ["Result 2", "", "95% Reduction in Fuel System Downtime"], ["Result 3", "", "Double the Service Interval"]],
+  "impact": "Engine Protection ROI > 300%; 95% Reduction in Fuel System Downtime; Double the Service Interval"
+}, {
+  "title": "Ceramic Production Facility - Australia",
+  "slug": "ceramic-production-facility-australia",
+  "industry": "Manufacturing & Industrial Plants",
+  "application": "Ceramic Wastewater Solid-Liquid Separation",
+  "fluid": "Ceramic Wastewater Solid-Liquid Separation",
+  "system": "JY-N95",
+  "image": "/images/industries/manufacturing-industrial-plants.jpg",
+  "background": "Ceramic Production Facility - Australia",
+  "challenge": "Ceramic Wastewater Solid-Liquid Separation application using JY-N95 for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Water Recycling: >90%"], ["Result 2", "", "Zero Consumable Waste"], ["Result 3", "", "Dry Solid Waste Discharge"]],
+  "impact": "Water Recycling: >90%; Zero Consumable Waste; Dry Solid Waste Discharge"
+}, {
+  "title": "Harbin Railway Bureau - Heilongjiang",
+  "slug": "harbin-railway-bureau-heilongjiang",
+  "industry": "Railway & Transportation",
+  "application": "Railway Locomotive Fuel Logistics",
+  "fluid": "Railway Locomotive Fuel Logistics",
+  "system": "High-flow filtration system",
+  "image": "/images/industries/power-generation.jpg",
+  "background": "Harbin Railway Bureau - Heilongjiang",
+  "challenge": "Railway Locomotive Fuel Logistics application using High-flow filtration system for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "High-Speed Refueling: 40m³"], ["Result 2", "", "Extreme Cold Adaptation"], ["Result 3", "", "Locomotive Injector Protection"]],
+  "impact": "High-Speed Refueling: 40m³; Extreme Cold Adaptation; Locomotive Injector Protection"
+}, {
+  "title": "Multi-unit 40 m³",
+  "slug": "multi-unit-40-m",
+  "industry": "Mining, Construction & Field Service",
+  "application": "Diesel Fuel (Mining Industry)",
+  "fluid": "Diesel Fuel (Mining Industry)",
+  "system": "JY-DX40",
+  "image": "/images/industries/mining-construction.jpg",
+  "background": "Multi-unit 40 m³",
+  "challenge": "Diesel Fuel (Mining Industry) application using JY-DX40 for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Reduced maintenance costs by 68%"], ["Result 2", "", "Increased fleet uptime by 30%"], ["Result 3", "", "Savings on OEM high-pressure injectors"]],
+  "impact": "Reduced maintenance costs by 68%; Increased fleet uptime by 30%; Savings on OEM high-pressure injectors"
+}, {
+  "title": "15 Units of Mobile JY-H130 for Flexible Bunkering",
+  "slug": "15-units-of-mobile-jy-h130-for-flexible-bunkering",
+  "industry": "Marine & Port Operations",
+  "application": "Marine Diesel (Bunkering & Fleet)",
+  "fluid": "Marine Diesel (Bunkering & Fleet)",
+  "system": "JY-H130",
+  "image": "/images/industries/fuel-terminals-depots.jpg",
+  "background": "15 Units of Mobile JY-H130 for Flexible Bunkering",
+  "challenge": "Marine Diesel (Bunkering & Fleet) application using JY-H130 for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "High Mobility & Flexibility"], ["Result 2", "", "Maintenance simplified by 50%"], ["Result 3", "", "Eliminated fuel system contamination"]],
+  "impact": "High Mobility & Flexibility; Maintenance simplified by 50%; Eliminated fuel system contamination"
+}, {
+  "title": "Sinopec Qilu Petrochemical - Process C12 Filtration",
+  "slug": "sinopec-qilu-petrochemical-process-c12-filtration",
+  "industry": "Fuel Terminals & Depots",
+  "application": "Petrochemical Process Fluid Purification",
+  "fluid": "Petrochemical Process Fluid Purification",
+  "system": "High-flow filtration system",
+  "image": "/images/industries/fuel-terminals-depots.jpg",
+  "background": "Sinopec Qilu Petrochemical - Process C12 Filtration",
+  "challenge": "Petrochemical Process Fluid Purification application using High-flow filtration system for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Catalyst Lifespan Extended by 40%"], ["Result 2", "", "Product Purity Improvement"], ["Result 3", "", "Zero Process Disruptions"]],
+  "impact": "Catalyst Lifespan Extended by 40%; Product Purity Improvement; Zero Process Disruptions"
+}, {
+  "title": "JY-DMF5 Rotating Membrane Filter for Waste Oil Regeneration",
+  "slug": "jy-dmf5-rotating-membrane-filter-for-waste-oil-regeneration",
+  "industry": "Waste Oil / Re-refining",
+  "application": "Lubricant Re-refining (Gums Treatment)",
+  "fluid": "Lubricant Re-refining (Gums Treatment)",
+  "system": "JY-DMF5",
+  "image": "/images/industries/waste-oil-rerefining.jpg",
+  "background": "JY-DMF5 Rotating Membrane Filter for Waste Oil Regeneration",
+  "challenge": "Lubricant Re-refining (Gums Treatment) application using JY-DMF5 for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "90% Reduction in Gum Content"], ["Result 2", "", "3x Flux Stability Improvement"], ["Result 3", "", "Continuous 24"]],
+  "impact": "90% Reduction in Gum Content; 3x Flux Stability Improvement; Continuous 24"
+}, {
+  "title": "360PETRO Chain Gas Stations - Myanmar",
+  "slug": "360petro-chain-gas-stations-myanmar",
+  "industry": "Fuel Retail & Logistics",
+  "application": "Fuel Retail Quality Control",
+  "fluid": "Fuel Retail Quality Control",
+  "system": "High-flow filtration system",
+  "image": "/images/industries/fuel-terminals-depots.jpg",
+  "background": "360PETRO Chain Gas Stations - Myanmar",
+  "challenge": "Fuel Retail Quality Control application using High-flow filtration system for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Premium Fuel Certification"], ["Result 2", "", "Zero Customer Complaints"], ["Result 3", "", "High-Flow Efficiency: 40m³"]],
+  "impact": "Premium Fuel Certification; Zero Customer Complaints; High-Flow Efficiency: 40m³"
+}, {
+  "title": "Mining Power Generators & Heavy Trucks",
+  "slug": "mining-power-generators-and-heavy-trucks",
+  "industry": "Mining, Construction & Field Service",
+  "application": "Diesel Fuel Purification",
+  "fluid": "Diesel Fuel Purification",
+  "system": "Custom Jingyuan filtration system",
+  "image": "/images/industries/mining-construction.jpg",
+  "background": "Mining Power Generators & Heavy Trucks",
+  "challenge": "Diesel Fuel Purification application using Custom Jingyuan filtration system for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Reduced Injector Failures by >90%"], ["Result 2", "", "Achieved Fuel Cleanliness of ISO 12"], ["Result 3", "", "Extended Fuel Filter Life by 4x"]],
+  "impact": "Reduced Injector Failures by >90%; Achieved Fuel Cleanliness of ISO 12; Extended Fuel Filter Life by 4x"
+}, {
+  "title": "Oleophilic-Hydrophobic Membrane Behavior Reference",
+  "slug": "oleophilic-hydrophobic-membrane-behavior-reference",
+  "industry": "Technical Reference",
+  "application": "Membrane technology reference",
+  "fluid": "Diesel and biodiesel fuel",
+  "system": "Jingyuan regenerable membrane technology",
+  "image": "/images/hero/hero-filtration-system.jpg",
+  "background": "Oleophilic-hydrophobic membrane behavior reference",
+  "challenge": "Technical reference explaining how oleophilic-hydrophobic membrane behavior supports water separation and fuel polishing.",
+  "metrics": [["Key behavior", "", "Hydrophobic surface helps reject and coalesce water droplets"], ["Fuel compatibility", "", "Oleophilic membrane pores support low-resistance diesel flow"], ["Operating value", "", "Rigid membrane structure helps maintain filtration precision"]],
+  "impact": "Hydrophobic surface helps reject and coalesce water droplets; oleophilic membrane pores support low-resistance diesel flow; rigid membrane structure helps maintain filtration precision"
+}, {
+  "title": "Multiple JY-DX40-W Units with Special Wedge-wire Elements",
+  "slug": "multiple-jy-dx40-w-units-with-special-wedge-wire-elements",
+  "industry": "Waste Oil / Re-refining",
+  "application": "Oil Re-refining (Waste Oil Recovery)",
+  "fluid": "Oil Re-refining (Waste Oil Recovery)",
+  "system": "JY-DX40-W",
+  "image": "/images/industries/waste-oil-rerefining.jpg",
+  "background": "Multiple JY-DX40-W Units with Special Wedge-wire Elements",
+  "challenge": "Oil Re-refining (Waste Oil Recovery) application using JY-DX40-W for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Zero Consumable Costs (Filter Elements)"], ["Result 2", "", "High Temperature & Corrosion Resistance"], ["Result 3", "", "90% Reduction in Maintenance Labor"]],
+  "impact": "Zero Consumable Costs (Filter Elements); High Temperature & Corrosion Resistance; 90% Reduction in Maintenance Labor"
+}, {
+  "title": "Panjin Oilfield Depot Network Standardization",
+  "slug": "unified-quality-standard",
+  "industry": "Fuel Terminals & Depots",
+  "application": "Regional Depot Network Standardization",
+  "fluid": "Regional Depot Network Standardization",
+  "system": "High-flow filtration system",
+  "image": "/images/industries/fuel-terminals-depots.jpg",
+  "background": "Unified Quality Standard",
+  "challenge": "Regional Depot Network Standardization application using High-flow filtration system for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Unified Quality Standard"], ["Result 2", "", "Standardized Fleet Deployment"], ["Result 3", "", "Simplified Maintenance Management"]],
+  "impact": "Unified Quality Standard; Standardized Fleet Deployment; Simplified Maintenance Management"
+}, {
+  "title": "4 Units of 20 m³",
+  "slug": "4-units-of-20-m",
+  "industry": "Power Generation",
+  "application": "Diesel Fuel (Waste-to-Energy)",
+  "fluid": "Diesel Fuel (Waste-to-Energy)",
+  "system": "High-flow filtration system",
+  "image": "/images/industries/power-generation.jpg",
+  "background": "4 Units of 20 m³",
+  "challenge": "Diesel Fuel (Waste-to-Energy) application using High-flow filtration system for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Reduced maintenance costs by 65%"], ["Result 2", "", "Increased productivity by 22%"], ["Result 3", "", "Extended lifespan of downstream nozzles"]],
+  "impact": "Reduced maintenance costs by 65%; Increased productivity by 22%; Extended lifespan of downstream nozzles"
+}, {
+  "title": "Distributed JY-DX5 Units for Subsidiary Fleet & Power Security",
+  "slug": "distributed-jy-dx5-units-for-subsidiary-fleet-and-power-security",
+  "industry": "Power Generation",
+  "application": "Diesel Fuel (Enterprise Internal Use)",
+  "fluid": "Diesel Fuel (Enterprise Internal Use)",
+  "system": "JY-DX5, JY-X5",
+  "image": "/images/industries/power-generation.jpg",
+  "background": "Distributed JY-DX5 Units for Subsidiary Fleet & Power Security",
+  "challenge": "Diesel Fuel (Enterprise Internal Use) application using JY-DX5, JY-X5 for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "75% reduction in injector failures"], ["Result 2", "", "Extended fuel filter life by 5x"], ["Result 3", "", "Zero downtime for critical power generators"]],
+  "impact": "75% reduction in injector failures; Extended fuel filter life by 5x; Zero downtime for critical power generators"
+}, {
+  "title": "15 Units of Mobile JY-H130 for Precision Filling",
+  "slug": "15-units-of-mobile-jy-h130-for-precision-filling",
+  "industry": "Marine & Port Operations",
+  "application": "Marine Hydraulic System (Fleet Management)",
+  "fluid": "Marine Hydraulic System (Fleet Management)",
+  "system": "JY-H130",
+  "image": "/images/industries/fuel-terminals-depots.jpg",
+  "background": "15 Units of Mobile JY-H130 for Precision Filling",
+  "challenge": "Marine Hydraulic System (Fleet Management) application using JY-H130 for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Precision Component Protection"], ["Result 2", "", "High Mobility & Flexibility"], ["Result 3", "", "Zero Initial Contamination"]],
+  "impact": "Precision Component Protection; High Mobility & Flexibility; Zero Initial Contamination"
+}, {
+  "title": "China Railway Kunming Group - Yunnan",
+  "slug": "china-railway-kunming-group-yunnan",
+  "industry": "Railway & Transportation",
+  "application": "Multi-Scale Railway Fuel Logistics",
+  "fluid": "Multi-Scale Railway Fuel Logistics",
+  "system": "High-flow filtration system",
+  "image": "/images/industries/power-generation.jpg",
+  "background": "China Railway Kunming Group - Yunnan",
+  "challenge": "Multi-Scale Railway Fuel Logistics application using High-flow filtration system for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Ultra-High Flow: 50m³"], ["Result 2", "", "Fleet-Wide Protection"], ["Result 3", "", "Adaptability to High Altitude"]],
+  "impact": "Ultra-High Flow: 50m³; Fleet-Wide Protection; Adaptability to High Altitude"
+}, {
+  "title": "JY-DX40 Lubricant Fine Filtration (10-15 m³",
+  "slug": "jy-dx40-lubricant-fine-filtration-10-15-m",
+  "industry": "Waste Oil / Re-refining",
+  "application": "Lubricant Re-refining (Circular Economy)",
+  "fluid": "Lubricant Re-refining (Circular Economy)",
+  "system": "JY-DX40",
+  "image": "/images/industries/waste-oil-rerefining.jpg",
+  "background": "JY-DX40 Lubricant Fine Filtration (10-15 m³",
+  "challenge": "Lubricant Re-refining (Circular Economy) application using JY-DX40 for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Achieved Group II Base Oil Standards"], ["Result 2", "", "Reduced filter consumable costs by 70%"], ["Result 3", "", "Zero unplanned shutdowns due to oil quality"]],
+  "impact": "Achieved Group II Base Oil Standards; Reduced filter consumable costs by 70%; Zero unplanned shutdowns due to oil quality"
+}, {
+  "title": "Qingdao Anbang Petrochemical - Diesel Loading Station",
+  "slug": "qingdao-anbang-petrochemical-diesel-loading-station",
+  "industry": "Fuel Terminals & Depots",
+  "application": "Refined Oil Delivery Quality Control",
+  "fluid": "Refined Oil Delivery Quality Control",
+  "system": "High-flow filtration system",
+  "image": "/images/industries/fuel-terminals-depots.jpg",
+  "background": "Qingdao Anbang Petrochemical - Diesel Loading Station",
+  "challenge": "Refined Oil Delivery Quality Control application using High-flow filtration system for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "High-Flow Loading Capability"], ["Result 2", "", "Zero Contamination Risk"], ["Result 3", "", "Meeting China VI Standards"]],
+  "impact": "High-Flow Loading Capability; Zero Contamination Risk; Meeting China VI Standards"
+}, {
+  "title": "Industrial-Scale Farm Diesel Purification - Australia",
+  "slug": "case-21",
+  "industry": "Agriculture",
+  "application": "Large-scale agricultural diesel purification",
+  "fluid": "Industrial filtration application",
+  "system": "Custom Jingyuan filtration system",
+  "image": "/images/industries/mining-construction.jpg",
+  "background": "Industrial-scale farm diesel purification in Australia",
+  "challenge": "Large-scale agricultural diesel purification application using Custom Jingyuan filtration system for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Asset protection", "", "Protected high-value John Deere and Case IH engines"], ["Storage risk control", "", "Reduced diesel bug, biological sludge, and humid-season contamination"], ["Fast refueling", "", "20,000 L/h fueling capacity for harvest-season fleet operations"]],
+  "impact": "Protected high-value agricultural equipment; reduced diesel bug and biological sludge risk; supported 20,000 L/h fast refueling during harvest operations"
+}, {
+  "title": "Infrastructure Projects - Kenya",
+  "slug": "infrastructure-projects-kenya",
+  "industry": "Mining, Construction & Field Service",
+  "application": "Construction Diesel Source Control",
+  "fluid": "Construction Diesel Source Control",
+  "system": "JY-T32A",
+  "image": "/images/industries/mining-construction.jpg",
+  "background": "Infrastructure Projects - Kenya",
+  "challenge": "Construction Diesel Source Control application using JY-T32A for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "100% Fuel Quality Compliance"], ["Result 2", "", "Reduced Equipment Maintenance by 60%"], ["Result 3", "", "Eliminated Water-Induced Engine Stalls"]],
+  "impact": "100% Fuel Quality Compliance; Reduced Equipment Maintenance by 60%; Eliminated Water-Induced Engine Stalls"
+}, {
+  "title": "Shandong Luqing Petrochemical - 60m³",
+  "slug": "shandong-luqing-petrochemical-60m",
+  "industry": "Fuel Terminals & Depots",
+  "application": "Diesel Outbound Quality Control",
+  "fluid": "Diesel Outbound Quality Control",
+  "system": "High-flow filtration system",
+  "image": "/images/industries/fuel-terminals-depots.jpg",
+  "background": "Shandong Luqing Petrochemical - 60m³",
+  "challenge": "Diesel Outbound Quality Control application using High-flow filtration system for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Outbound Efficiency: 60m³"], ["Result 2", "", "Zero Quality Disputes"], ["Result 3", "", "Meets \"Super-Clean\" Fuel Standards"]],
+  "impact": "Outbound Efficiency: 60m³; Zero Quality Disputes; Meets \"Super-Clean\" Fuel Standards"
+}, {
+  "title": "Southeast Asia Diesel Fuel Contamination Reference",
+  "slug": "southeast-asia-diesel-fuel-contamination-reference",
+  "industry": "Technical Reference",
+  "application": "Diesel fuel contamination reference",
+  "fluid": "Diesel and biodiesel fuel",
+  "system": "Jingyuan fuel polishing systems",
+  "image": "/images/technology/membrane-filtration.jpg",
+  "background": "Southeast Asia diesel fuel contamination reference",
+  "challenge": "Technical reference covering water affinity, oxidation, gum formation, and tropical storage risk in Southeast Asian diesel applications.",
+  "metrics": [["Water risk", "", "Addresses high humidity and water contamination"], ["Oxidation risk", "", "Highlights gum and sludge formation in tropical storage"], ["Selection value", "", "Supports choosing filtration systems for regional fuel quality problems"]],
+  "impact": "Addresses water contamination, oxidation, gum formation, and tropical diesel storage risk"
+}, {
+  "title": "Ningxia Ruike Petrochemical - Gasoline & Diesel Delivery",
+  "slug": "ningxia-ruike-petrochemical-gasoline-and-diesel-delivery",
+  "industry": "Fuel Terminals & Depots",
+  "application": "Refinery Outbound Quality Control",
+  "fluid": "Refinery Outbound Quality Control",
+  "system": "High-flow filtration system",
+  "image": "/images/industries/fuel-terminals-depots.jpg",
+  "background": "Ningxia Ruike Petrochemical - Gasoline & Diesel Delivery",
+  "challenge": "Refinery Outbound Quality Control application using High-flow filtration system for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "100% Factory-Gate Pass Rate"], ["Result 2", "", "Ultra-High Loading Efficiency (60m³"], ["Result 3", "", "Dual-Media Versatility"]],
+  "impact": "100% Factory-Gate Pass Rate; Ultra-High Loading Efficiency (60m³; Dual-Media Versatility"
+}, {
+  "title": "Skid-mounted 10 m³",
+  "slug": "skid-mounted-10-m",
+  "industry": "Agriculture",
+  "application": "Diesel Fuel (Agricultural Bulk Storage)",
+  "fluid": "Diesel Fuel (Agricultural Bulk Storage)",
+  "system": "JY-219A",
+  "image": "/images/industries/mining-construction.jpg",
+  "background": "Skid-mounted 10 m³",
+  "challenge": "Diesel Fuel (Agricultural Bulk Storage) application using JY-219A for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Bulk Purification (10 m³"], ["Result 2", "", "Total Fuel Quality Control"], ["Result 3", "", "90% reduction in storage tank sludge"]],
+  "impact": "Bulk Purification (10 m³; Total Fuel Quality Control; 90% reduction in storage tank sludge"
+}, {
+  "title": "High-Flow B35/B40 Biodiesel Purification for Mega Mining Fleet",
+  "slug": "high-flow-b35-b40-biodiesel-purification-for-mega-mining-fleet",
+  "industry": "Mining, Construction & Field Service",
+  "application": "High-flow bio-diesel purification for mining fleet",
+  "fluid": "High-Flow Bio-diesel (B35",
+  "system": "JY-DX40",
+  "image": "/images/industries/mining-construction.jpg",
+  "background": "High-flow B35/B40 biodiesel purification for a mega mining fleet",
+  "challenge": "High-flow bio-diesel purification for mining fleet application using JY-DX40 for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Maintenance cost", "", "Reduced annual fuel-system maintenance spending by 68%"], ["Fleet availability", "", "Improved availability of critical excavation and haulage equipment by 30%"], ["Engine protection", "", "Addressed injector varnish and carbon buildup caused by biodiesel gums"]],
+  "impact": "Reduced annual fuel-system maintenance spending by 68%; improved mining fleet availability by 30%; addressed injector varnish and carbon buildup caused by biodiesel gums"
+}, {
+  "title": "High-Flow Diesel Filtration for Oilfield Power & Drilling Rigs",
+  "slug": "high-flow-diesel-filtration-for-oilfield-power-and-drilling-rigs",
+  "industry": "Power Generation",
+  "application": "Diesel Purification in Desert Environments",
+  "fluid": "Diesel Purification in Desert Environments",
+  "system": "High-flow filtration system",
+  "image": "/images/industries/power-generation.jpg",
+  "background": "High-Flow Diesel Filtration for Oilfield Power & Drilling Rigs",
+  "challenge": "Diesel Purification in Desert Environments application using High-flow filtration system for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Fuel-system reliability", "", "Eliminated fuel contamination shutdowns for drilling-rig generator sets"], ["Injector wear", "", "Reduced injector wear by 85%"], ["Flow capacity", "", "20 m3/h processing capacity for large oilfield fuel transfer"]],
+  "impact": "Eliminated fuel contamination shutdowns; reduced injector wear by 85%; supported 20 m3/h fuel transfer capacity"
+}, {
+  "title": "Mining Machinery & Heavy-Duty Fleet - NW China",
+  "slug": "mining-machinery-and-heavy-duty-fleet-nw-china",
+  "industry": "Mining, Construction & Field Service",
+  "application": "Field Diesel Refueling & Purification",
+  "fluid": "Field Diesel Refueling & Purification",
+  "system": "JY-219A",
+  "image": "/images/industries/mining-construction.jpg",
+  "background": "Mining Machinery & Heavy-Duty Fleet - NW China",
+  "challenge": "Field Diesel Refueling & Purification application using JY-219A for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Fuel Savings: 5-10%"], ["Result 2", "", "Engine Lifespan Extended by 2-3x"], ["Result 3", "", "Maintenance Cost Reduction"]],
+  "impact": "Fuel Savings: 5-10%; Engine Lifespan Extended by 2-3x; Maintenance Cost Reduction"
+}, {
+  "title": "Mobile JY-G100 Units for Construction Fleet in Senegal",
+  "slug": "jy-g100-mobile-jy-g100-units-for-construction-fleet-in-senegal",
+  "industry": "Mining, Construction & Field Service",
+  "application": "Diesel Fuel (Construction Machinery)",
+  "fluid": "Diesel Fuel (Construction Machinery)",
+  "system": "JY-G100",
+  "image": "/images/industries/mining-construction.jpg",
+  "background": "Mobile JY-G100 units for construction fleet in Senegal",
+  "challenge": "Diesel Fuel (Construction Machinery) application using JY-G100 for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Reduced injector failure rate by 80%"], ["Result 2", "", "Increased machine uptime by 25%"], ["Result 3", "", "60% savings on secondary fuel filters"]],
+  "impact": "Reduced injector failure rate by 80%; Increased machine uptime by 25%; 60% savings on secondary fuel filters"
+}, {
+  "title": "JY-DX40 for Regional Fuel Terminals",
+  "slug": "jy-dx40-for-regional-fuel-terminals",
+  "industry": "Fuel Terminals & Depots",
+  "application": "Diesel Fuel (Multi-Depot Distribution)",
+  "fluid": "Diesel Fuel (Multi-Depot Distribution)",
+  "system": "JY-DX40",
+  "image": "/images/industries/fuel-terminals-depots.jpg",
+  "background": "JY-DX40 for Regional Fuel Terminals",
+  "challenge": "Diesel Fuel (Multi-Depot Distribution) application using JY-DX40 for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Unified Fuel Quality Across Sites"], ["Result 2", "", "Maintenance costs reduced by 60%"], ["Result 3", "", "High Flow Efficiency (40 m³"]],
+  "impact": "Unified Fuel Quality Across Sites; Maintenance costs reduced by 60%; High Flow Efficiency (40 m³"
+}, {
+  "title": "Industrial Manufacturing Plant - Pakistan",
+  "slug": "industrial-manufacturing-plant-pakistan",
+  "industry": "Manufacturing & Industrial Plants",
+  "application": "Heat Transfer Oil Solid Impurity Removal",
+  "fluid": "Heat Transfer Oil Solid Impurity Removal",
+  "system": "JY-N95",
+  "image": "/images/industries/manufacturing-industrial-plants.jpg",
+  "background": "Industrial Manufacturing Plant - Pakistan",
+  "challenge": "Heat Transfer Oil Solid Impurity Removal application using JY-N95 for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Restored Heat Transfer Efficiency"], ["Result 2", "", "Protected Thermal Oil Boilers"], ["Result 3", "", "Zero Consumable Operation"]],
+  "impact": "Restored Heat Transfer Efficiency; Protected Thermal Oil Boilers; Zero Consumable Operation"
+}, {
+  "title": "JY-DX5 Fuel Polishing for Diesel Generator Systems",
+  "slug": "jy-dx5-fuel-polishing",
+  "industry": "Power Generation",
+  "application": "Diesel generator fuel polishing",
+  "fluid": "Industrial filtration application",
+  "system": "JY-DX5",
+  "image": "/images/industries/power-generation.jpg",
+  "background": "JY-DX5 fuel polishing for diesel generator systems",
+  "challenge": "Diesel generator fuel polishing application using JY-DX5 for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Water and particles", "", "Targets the two most common generator fuel risks: water ingress and particle contamination"], ["Engine protection", "", "Keeps stored diesel cleaner before fuel reaches the engine"], ["Backup readiness", "", "Supports reliable generator operation during standby events"]],
+  "impact": "Targets water ingress and particle contamination; keeps stored diesel cleaner before engine use; supports reliable standby generator operation"
+}, {
+  "title": "Private Fuel Station for Mercedes-Benz Mixer Fleet",
+  "slug": "private-fuel-station-for-mercedes-benz-mixer-fleet",
+  "industry": "Mining, Construction & Field Service",
+  "application": "Diesel Purification for Concrete Transport",
+  "fluid": "Diesel Purification for Concrete Transport",
+  "system": "Custom Jingyuan filtration system",
+  "image": "/images/industries/mining-construction.jpg",
+  "background": "Private Fuel Station for Mercedes-Benz Mixer Fleet",
+  "challenge": "Diesel Purification for Concrete Transport application using Custom Jingyuan filtration system for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Maintenance Cost Savings: >70%"], ["Result 2", "", "Extended Injector Life by 3-5x"], ["Result 3", "", "Fuel Cost Arbitrage"]],
+  "impact": "Maintenance Cost Savings: >70%; Extended Injector Life by 3-5x; Fuel Cost Arbitrage"
+}, {
+  "title": "Henan Nanyang Donghua Petrochemical & Hengsheng Technology",
+  "slug": "henan-nanyang-donghua-petrochemical-and-hengsheng-technology",
+  "industry": "Fuel Terminals & Depots",
+  "application": "Ultra-High Flow Storage Terminal QC",
+  "fluid": "Ultra-High Flow Storage Terminal QC",
+  "system": "High-flow filtration system",
+  "image": "/images/industries/fuel-terminals-depots.jpg",
+  "background": "Henan Nanyang Donghua Petrochemical & Hengsheng Technology",
+  "challenge": "Ultra-High Flow Storage Terminal QC application using High-flow filtration system for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Industry-Leading Flow: 80m³"], ["Result 2", "", "Fast-Track Loading Capability"], ["Result 3", "", "Zero Outbound Quality Risks"]],
+  "impact": "Industry-Leading Flow: 80m³; Fast-Track Loading Capability; Zero Outbound Quality Risks"
+}, {
+  "title": "Aluminum Profile Extrusion Line - Liaoning",
+  "slug": "aluminum-profile-extrusion-line-liaoning",
+  "industry": "Manufacturing & Industrial Plants",
+  "application": "Aluminum Extrusion Oil Purification",
+  "fluid": "Aluminum Extrusion Oil Purification",
+  "system": "JY-N95",
+  "image": "/images/industries/manufacturing-industrial-plants.jpg",
+  "background": "Aluminum Profile Extrusion Line - Liaoning",
+  "challenge": "Aluminum Extrusion Oil Purification application using JY-N95 for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Zero Filter Consumable Cost"], ["Result 2", "", "98% Aluminum Powder Recovery"], ["Result 3", "", "Improved Product Surface Finish"]],
+  "impact": "Zero Filter Consumable Cost; 98% Aluminum Powder Recovery; Improved Product Surface Finish"
+}, {
+  "title": "Shandong Renewable Energy Co., Ltd.",
+  "slug": "shandong-renewable-energy-co-ltd",
+  "industry": "Fuel Terminals & Depots",
+  "application": "Diesel Refinement & Quality Polishing",
+  "fluid": "Diesel Refinement & Quality Polishing",
+  "system": "High-flow filtration system",
+  "image": "/images/industries/fuel-terminals-depots.jpg",
+  "background": "Shandong Renewable Energy Co., Ltd.",
+  "challenge": "Diesel Refinement & Quality Polishing application using High-flow filtration system for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Achieved Crystal Clarity"], ["Result 2", "", "100% Removal of Fine Colloids"], ["Result 3", "", "High-Volume Processing: 40m³"]],
+  "impact": "Achieved Crystal Clarity; 100% Removal of Fine Colloids; High-Volume Processing: 40m³"
+}, {
+  "title": "Jieyang Gas Station - Guangdong",
+  "slug": "jieyang-gas-station-guangdong",
+  "industry": "Fuel Retail & Logistics",
+  "application": "Fuel Quality Assurance for Logistics Hub",
+  "fluid": "Fuel Quality Assurance for Logistics Hub",
+  "system": "High-flow filtration system",
+  "image": "/images/industries/fuel-terminals-depots.jpg",
+  "background": "Jieyang Gas Station - Guangdong",
+  "challenge": "Fuel Quality Assurance for Logistics Hub application using High-flow filtration system for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Hazy fuel control", "", "Eliminated hazy diesel issues caused by humid southern operating conditions"], ["Dispenser maintenance", "", "Extended dispenser filter life by 4x"], ["Unloading speed", "", "40 m3/h flow allowed unloading without added downtime"]],
+  "impact": "Eliminated hazy diesel issues; extended dispenser filter life by 4x; supported 40 m3/h unloading without added downtime"
+}, {
+  "title": "Ningxia Zhongsheng Petroleum - Diesel Unloading",
+  "slug": "ningxia-zhongsheng-petroleum-diesel-unloading",
+  "industry": "Fuel Retail & Logistics",
+  "application": "Gas Station Inbound Quality Control",
+  "fluid": "Gas Station Inbound Quality Control",
+  "system": "High-flow filtration system",
+  "image": "/images/industries/fuel-terminals-depots.jpg",
+  "background": "Ningxia Zhongsheng Petroleum - Diesel Unloading",
+  "challenge": "Gas Station Inbound Quality Control application using High-flow filtration system for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Tank cleanliness", "", "Reduced storage tank sludge and extended tank-cleaning intervals by more than 3x"], ["Dispenser protection", "", "Protected dispenser flow meters and pump components"], ["Unloading speed", "", "40 m3/h flow supported high-speed diesel unloading"]],
+  "impact": "Reduced storage tank sludge and extended cleaning intervals by more than 3x; protected dispenser flow meters and pump components; supported 40 m3/h unloading"
+}, {
+  "title": "Dalian Beiliang Port Oil Depot - Liaoning",
+  "slug": "dalian-beiliang-port-oil-depot-liaoning",
+  "industry": "Marine & Port Operations",
+  "application": "Port Logistics Fuel Quality Control",
+  "fluid": "Port Logistics Fuel Quality Control",
+  "system": "High-flow filtration system",
+  "image": "/images/industries/fuel-terminals-depots.jpg",
+  "background": "Dalian Beiliang Port Oil Depot - Liaoning",
+  "challenge": "Port Logistics Fuel Quality Control application using High-flow filtration system for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Marine-Grade Corrosion Resistance"], ["Result 2", "", "Effective Moisture Removal"], ["Result 3", "", "High-Speed Loading: 60m³"]],
+  "impact": "Marine-Grade Corrosion Resistance; Effective Moisture Removal; High-Speed Loading: 60m³"
+}, {
+  "title": "Zhongshan Zhongran Oil - Process Quality Control",
+  "slug": "zhongshan-zhongran-oil-process-quality-control",
+  "industry": "Fuel Terminals & Depots",
+  "application": "Diesel Process Filtration",
+  "fluid": "Diesel Process Filtration",
+  "system": "High-flow filtration system",
+  "image": "/images/industries/fuel-terminals-depots.jpg",
+  "background": "Zhongshan Zhongran Oil - Process Quality Control",
+  "challenge": "Diesel Process Filtration application using High-flow filtration system for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "High-Flow Process Continuity (60m³"], ["Result 2", "", "100% Product Consistency"], ["Result 3", "", "Reduced Downtime by 70%"]],
+  "impact": "High-Flow Process Continuity (60m³; 100% Product Consistency; Reduced Downtime by 70%"
+}, {
+  "title": "Ningbo & Taizhou Oil Depots - East China",
+  "slug": "ningbo-and-taizhou-oil-depots-east-china",
+  "industry": "Fuel Terminals & Depots",
+  "application": "High-Throughput Regional Energy Hubs",
+  "fluid": "High-Throughput Regional Energy Hubs",
+  "system": "High-flow filtration system",
+  "image": "/images/industries/fuel-terminals-depots.jpg",
+  "background": "Ningbo & Taizhou Oil Depots - East China",
+  "challenge": "High-Throughput Regional Energy Hubs application using High-flow filtration system for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Ultimate Flow Performance: 80m³"], ["Result 2", "", "Zero Outbound Bottlenecks"], ["Result 3", "", "100% Quality Compliance"]],
+  "impact": "Ultimate Flow Performance: 80m³; Zero Outbound Bottlenecks; 100% Quality Compliance"
+}, {
+  "title": "Daqing Oilfield Oil Depot - Heilongjiang",
+  "slug": "daqing-oilfield-oil-depot-heilongjiang",
+  "industry": "Fuel Terminals & Depots",
+  "application": "National Strategic Energy Hub QC",
+  "fluid": "National Strategic Energy Hub QC",
+  "system": "High-flow filtration system",
+  "image": "/images/industries/fuel-terminals-depots.jpg",
+  "background": "Daqing Oilfield Oil Depot - Heilongjiang",
+  "challenge": "National Strategic Energy Hub QC application using High-flow filtration system for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Serving National Strategy"], ["Result 2", "", "Extreme Cold Reliability"], ["Result 3", "", "High-Efficiency Loading: 40m³"]],
+  "impact": "Serving National Strategy; Extreme Cold Reliability; High-Efficiency Loading: 40m³"
+}, {
+  "title": "Environmental Technology Sector - Guiyang",
+  "slug": "environmental-technology-sector-guiyang",
+  "industry": "Waste Oil / Re-refining",
+  "application": "Waste Lubricant Reclamation",
+  "fluid": "Waste Lubricant Reclamation",
+  "system": "JY-N95",
+  "image": "/images/industries/waste-oil-rerefining.jpg",
+  "background": "Environmental Technology Sector - Guiyang",
+  "challenge": "Waste Lubricant Reclamation application using JY-N95 for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Double the Life of Downstream Distillation Units"], ["Result 2", "", "Achieved High-Grade Recycled Base Oil"], ["Result 3", "", "95% Removal of Abrasive Metal Particles"]],
+  "impact": "Double the Life of Downstream Distillation Units; Achieved High-Grade Recycled Base Oil; 95% Removal of Abrasive Metal Particles"
+}, {
+  "title": "Lubricating Oil Recycling Process - Chongqing",
+  "slug": "lubricating-oil-recycling-process-chongqing",
+  "industry": "Waste Oil / Re-refining",
+  "application": "Waste Oil Environmental Reclamation",
+  "fluid": "Waste Oil Environmental Reclamation",
+  "system": "JY-N95",
+  "image": "/images/industries/waste-oil-rerefining.jpg",
+  "background": "Lubricating Oil Recycling Process - Chongqing",
+  "challenge": "Waste Oil Environmental Reclamation application using JY-N95 for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Improved Resource Recovery Rate"], ["Result 2", "", "Protected Downstream Refining Equipment"], ["Result 3", "", "Reduced Hazardous Waste Disposal Costs"]],
+  "impact": "Improved Resource Recovery Rate; Protected Downstream Refining Equipment; Reduced Hazardous Waste Disposal Costs"
+}, {
+  "title": "Remote Mountain Mining Site - Malaysia",
+  "slug": "remote-mountain-mining-site-malaysia",
+  "industry": "Mining, Construction & Field Service",
+  "application": "Tropical Mining Diesel Purification",
+  "fluid": "Tropical Mining Diesel Purification",
+  "system": "JY-T100",
+  "image": "/images/industries/mining-construction.jpg",
+  "background": "Remote Mountain Mining Site - Malaysia",
+  "challenge": "Tropical Mining Diesel Purification application using JY-T100 for cleaner fluid, lower maintenance burden, and more reliable operation.",
+  "metrics": [["Result 1", "", "Solved High-Humidity Fuel Issues"], ["Result 2", "", "Injector Lifespan Extended by 300%"], ["Result 3", "", "Reduced Logistics Costs"]],
+  "impact": "Solved High-Humidity Fuel Issues; Injector Lifespan Extended by 300%; Reduced Logistics Costs"
+}];
+
+/* src/data/siteData.js */
+const navItems = [["Home", "/"], ["Solutions", "/solutions"], ["Industries & Case Studies", "/case-studies"], ["Technology Blog", "/technology-blog"], ["Products", "/products"], ["About", "/about"], ["Contact", "/contact"]];
+const valueCards = [{
+  title: "Multi-Year Filter Life",
+  text: "Many Jingyuan membrane systems are designed for 2-4 years of service life depending on operating conditions, instead of frequent disposable filter replacement cycles."
+}, {
+  title: "Regenerable Membrane Technology",
+  text: "Washable and backflushable membrane configurations help recover flow, extend filter life, and reduce consumable dependency."
+}, {
+  title: "Lower Maintenance Burden",
+  text: "Fewer consumable changes mean less labor, fewer shutdowns, and a lower-risk maintenance routine for critical fluid systems."
+}, {
+  title: "Built for Real Industrial Fluids",
+  text: "Systems are configured for water, particles, sludge, oxidation byproducts, gum, resin, high-viscosity oils, and harsh field environments."
+}];
+const solutions = [{
+  title: "Mobile & Field Filtration Systems",
+  slug: "mobile-field-filtration",
+  problem: "Unstable field fuel quality and contaminated service fluids can stop equipment far from maintenance infrastructure.",
+  useCases: ["Construction and mining sites", "Service trucks and fleet fueling", "Remote operations"],
+  products: ["JY-219A", "JY-M50", "JY-M50H", "JY-E50", "JY-DM50", "JY-H130"],
+  technologies: ["Regenerable Membrane Filtration"],
+  industries: ["Mining, Construction & Field Service", "Data Centers"],
+  detail: {
+    problem: "Mobile fleets and remote assets often run with fuel and oil exposed to dust, water, tank debris, and inconsistent supply chains.",
+    traditional: "Disposable filter elements clog quickly in dirty field environments, requiring frequent replacement and creating uncertainty around fuel cleanliness at the point of use.",
+    approach: "Jingyuan mobile systems combine staged filtration, cleanable membrane elements, water separation, metering, and portable power options for field fueling and service-clean work.",
+    families: ["Mobile filtration units", "Industrial oil purification", "Compact diesel filtration"],
+    cases: []
+  }
+}, {
+  title: "In-Plant Oil & Fluid Purification",
+  slug: "in-plant-oil-fluid-purification",
+  problem: "Oil cleanliness directly affects filling quality, hydraulic reliability, equipment wear, and batch rework.",
+  useCases: ["Lubricant blending and filling", "Hydraulic and gear oil service", "Turbine, transformer, and manufacturing fluids"],
+  products: ["JY-DX40", "JY-G100", "JY-H130", "JY-H330", "JY-A10", "JY-A20", "JY-A30"],
+  technologies: ["Regenerable Membrane Filtration", "Centrifugal Separation"],
+  industries: ["Lubricant Manufacturing & Blending", "Manufacturing & Industrial Plants", "Power Generation"],
+  detail: {
+    problem: "Fine particles, water, emulsified contamination, and oxidation byproducts can cause failed cleanliness targets, nozzle wear, downtime, and rework.",
+    traditional: "Filter bags and cartridges can become a recurring consumable expense and may require repeated passes to reach strict oil cleanliness targets.",
+    approach: "Jingyuan systems are configured for fill-clean and service-clean applications using staged separation, membrane polishing, magnetic capture where relevant, and skid or mobile formats.",
+    families: ["Industrial oil purification", "Skid-mounted membrane systems"],
+    cases: ["Texas Lubricant Manufacturer Improves Oil Cleanliness and Reduces Rework with JY-DX40"]
+  }
+}, {
+  title: "Fuel Storage & Bulk Fuel Polishing",
+  slug: "fuel-storage-bulk-polishing",
+  problem: "Stored diesel can accumulate water, particles, sludge, gum, and microbial byproducts during long storage cycles.",
+  useCases: ["Generator day tanks", "Fuel farms and backup power", "Tank recirculation and transfer loops"],
+  products: ["JY-T32", "JY-T32A", "JY-T100", "JY-DX5", "JY-DX40"],
+  technologies: ["Regenerable Membrane Filtration"],
+  industries: ["Data Centers", "Power Generation", "Fuel Terminals & Depots"],
+  detail: {
+    problem: "Backup fuel is often stored for long periods, but generator reliability depends on clean fuel at the moment power is needed.",
+    traditional: "Basic water separators and cartridge filters may not control fine particles, emulsified water, and storage-related contamination with predictable maintenance intervals.",
+    approach: "Jingyuan fuel polishing systems remove water and particles from diesel storage and transfer loops with cleanable membrane filtration and scalable flow configurations.",
+    families: ["Compact diesel filtration", "Skid-mounted membrane systems"],
+    cases: []
+  }
+}, {
+  title: "High-Flow Transfer & Terminal Filtration",
+  slug: "high-flow-terminal-filtration",
+  problem: "Large-volume fuel transfer requires high throughput without compromising delivery cleanliness or tank protection.",
+  useCases: ["Fuel terminals and depots", "Port and terminal operations", "Large oil storage and delivery loops"],
+  products: ["JY-DL60", "JY-DX40", "JY-A20", "JY-A30", "JY-Q325"],
+  technologies: ["Regenerable Membrane Filtration"],
+  industries: ["Fuel Terminals & Depots", "Power Generation"],
+  detail: {
+    problem: "High-flow operations need to control contamination across tanks, loading, unloading, and delivery without slowing the supply chain.",
+    traditional: "Disposable filtration at terminal scale can create high consumable usage, labor burden, and inconsistent service intervals under variable fuel quality.",
+    approach: "Jingyuan high-flow skids and containerized stations support bulk transfer, storage loops, and deployment-ready terminal polishing with membrane or modular cluster configurations.",
+    families: ["High-flow depot/terminal systems", "Skid-mounted membrane systems"],
+    cases: []
+  }
+}, {
+  title: "Difficult Fluids & Specialty Filtration",
+  slug: "difficult-fluids-specialty-filtration",
+  problem: "High-viscosity, high-solids, corrosive, or resinous fluids can blind conventional filters and disrupt production.",
+  useCases: ["Waste oil re-refining", "Biodiesel gum removal", "Cutting fluids, emulsions, and high-solids fluids"],
+  products: ["JY-DX5-W", "JY-G100-W", "JY-DMF5", "JY-N95", "JY-DX40-W"],
+  technologies: ["Wedge Wire Filtration", "Dynamic Membrane Filtration", "Centrifugal Separation"],
+  industries: ["Waste Oil / Re-refining", "Manufacturing & Industrial Plants"],
+  detail: {
+    problem: "Difficult fluids often contain suspended solids, gum, resin, high viscosity, or corrosive chemistry that quickly defeats ordinary media.",
+    traditional: "Paper, bag, and cartridge filters can blind rapidly, demand frequent changeout, and introduce downtime in dirty front-end processes.",
+    approach: "Jingyuan uses washable wedge wire, shear-enhanced dynamic membrane, and media-free centrifugal separation depending on the fluid and contaminant profile.",
+    families: ["Wedge wire and difficult-fluid systems", "Centrifugal and dynamic membrane systems"],
+    cases: []
+  }
+}];
+const industries = [{
+  title: "Data Centers",
+  slug: "data-centers",
+  image: "/images/industries/data-center.jpg",
+  pain: "Backup generator fuel reliability, long diesel storage cycles, contamination risk, and uptime requirements.",
+  solutions: ["Fuel Storage & Bulk Fuel Polishing", "Mobile & Field Filtration Systems"],
+  products: ["JY-T32", "JY-T100", "JY-DX5", "JY-DX40"],
+  technologies: ["Regenerable Membrane Filtration"],
+  cases: []
+}, {
+  title: "Power Generation",
+  slug: "power-generation",
+  image: "/images/industries/power-generation.jpg",
+  pain: "Diesel generator reliability, fuel water and particle contamination, and turbine or lube oil cleanliness.",
+  solutions: ["Fuel Storage & Bulk Fuel Polishing", "In-Plant Oil & Fluid Purification"],
+  products: ["JY-DX5", "JY-DX40", "JY-H330", "JY-A20"],
+  technologies: ["Regenerable Membrane Filtration", "Centrifugal Separation"],
+  cases: []
+}, {
+  title: "Lubricant Manufacturing & Blending",
+  slug: "lubricant-manufacturing",
+  image: "/images/industries/lubricant-manufacturing.jpg",
+  pain: "Final product cleanliness, OEM quality requirements, batch rework, and filling nozzle wear.",
+  solutions: ["In-Plant Oil & Fluid Purification"],
+  products: ["JY-DX40", "JY-G100", "JY-A10", "JY-A20"],
+  technologies: ["Regenerable Membrane Filtration"],
+  cases: ["Texas EGF lubricant blending case"]
+}, {
+  title: "Fuel Terminals & Depots",
+  slug: "fuel-terminals-depots",
+  image: "/images/industries/fuel-terminals-depots.jpg",
+  pain: "Large-volume diesel transfer, tank contamination, and polishing before delivery.",
+  solutions: ["High-Flow Transfer & Terminal Filtration", "Fuel Storage & Bulk Fuel Polishing"],
+  products: ["JY-DL60", "JY-Q325", "JY-DX40", "JY-A30"],
+  technologies: ["Regenerable Membrane Filtration"],
+  cases: []
+}, {
+  title: "Mining, Construction & Field Service",
+  slug: "mining-construction",
+  image: "/images/industries/mining-construction.jpg",
+  pain: "Dusty environments, unstable fuel quality, and mobile equipment downtime.",
+  solutions: ["Mobile & Field Filtration Systems"],
+  products: ["JY-219A", "JY-M50", "JY-E50", "JY-DM50", "JY-H130"],
+  technologies: ["Regenerable Membrane Filtration"],
+  cases: []
+}, {
+  title: "Manufacturing & Industrial Plants",
+  slug: "manufacturing-industrial-plants",
+  image: "/images/industries/manufacturing-industrial-plants.jpg",
+  pain: "Hydraulic oil, gear oil, cutting fluid, and process fluid contamination.",
+  solutions: ["In-Plant Oil & Fluid Purification", "Difficult Fluids & Specialty Filtration"],
+  products: ["JY-G100", "JY-H130", "JY-H330", "JY-DMF5"],
+  technologies: ["Regenerable Membrane Filtration", "Dynamic Membrane Filtration"],
+  cases: []
+}, {
+  title: "Wind Energy",
+  slug: "wind-energy",
+  image: "/images/industries/wind-energy.jpg",
+  pain: "Gearbox oil change at height, safety exposure, downtime, and high-viscosity gear oil.",
+  solutions: ["Mobile & Field Filtration Systems", "In-Plant Oil & Fluid Purification"],
+  products: ["JY-F35", "JY-H130", "JY-G100-W"],
+  technologies: ["Wedge Wire Filtration", "Regenerable Membrane Filtration"],
+  cases: []
+}, {
+  title: "Waste Oil / Re-refining",
+  slug: "waste-oil-rerefining",
+  image: "/images/industries/waste-oil-rerefining.jpg",
+  pain: "Dirty waste oil, catalyst protection, variable viscosity, and front-end process protection.",
+  solutions: ["Difficult Fluids & Specialty Filtration"],
+  products: ["JY-DX40-W", "JY-DX5-W", "JY-N95"],
+  technologies: ["Wedge Wire Filtration", "Centrifugal Separation"],
+  cases: []
+}];
+const technologies = [{
+  title: "Regenerable Membrane Filtration",
+  slug: "regenerable-membrane-filtration",
+  image: "/images/technology/membrane-filtration.jpg",
+  summary: "Long-life high-polymer composite membrane filtration for diesel, lubricating oil, water separation, and particle removal.",
+  points: ["Jingyuan high-polymer composite membrane with oleophilic-hydrophobic behavior.", "Micro-pore screening, particle interception, and water separation for oil and fuel.", "Nitrogen or compressed-air backflush, with chemical or manual cleaning where applicable.", "Long service life, often 2-4 years depending on product, application, and operating conditions.", "Low-pressure operation around 0.2-0.35 MPa for many systems.", "Lower consumable cost than disposable paper or filter bag systems."]
+}, {
+  title: "Wedge Wire Filtration",
+  slug: "wedge-wire-filtration",
+  image: "/images/technology/wedge-wire-filtration.jpg",
+  summary: "Washable stainless steel V-wire surface filtration for high-viscosity, high-solids, hot, corrosive, or dirty fluids.",
+  points: ["Stainless steel wedge wire / V-wire structure with surface filtration.", "Outside-narrow-inside-wide slot geometry supports physical cleaning.", "Handles high viscosity, high solids, high temperature, and corrosive media.", "Washable, physically cleanable, long-life metallic element concept.", "Suitable for JY-DX5-W, JY-G100-W, and JY-DX40-W."]
+}, {
+  title: "Dynamic Membrane Filtration",
+  slug: "dynamic-membrane-filtration",
+  image: "/images/technology/dynamic-membrane-filtration.jpg",
+  summary: "Shear-enhanced rotating membrane filtration for high-viscosity and high-suspended-solids streams.",
+  points: ["Rotating membrane disk creates shear-enhanced filtration.", "300-1000 rpm adjustable speed.", "Low pressure operation around 0.2-0.3 MPa.", "Designed for high-viscosity and high-suspended-solids fluids.", "Used in biodiesel gum removal, fermentation liquid, difficult wastewater, and nano-powder washing."]
+}, {
+  title: "Centrifugal Separation",
+  slug: "centrifugal-separation",
+  image: "/images/technology/centrifugal-separation.png",
+  summary: "Automatic centrifugal particle separation for continuous industrial liquid purification with no filter media consumables.",
+  points: ["JY-N95 automatic centrifuge platform.", "2200G centrifugal force.", "1-5 um particle separation.", "PLC automatic operation.", "No filter media consumables for continuous industrial liquid purification."]
+}, {
+  title: "Selection Guide",
+  slug: "selection-guide",
+  summary: "A practical guide for choosing membrane, wedge wire, dynamic membrane, centrifugal, mobile, or high-flow systems.",
+  points: ["Choose membrane systems for diesel, lubricating oil, water and particle removal, and long-life filtration.", "Choose wedge wire for high viscosity, high solids, high temperature, corrosive, or dirty fluids.", "Choose dynamic membrane for high-concentration, high-viscosity, high-suspended-solids difficult fluids.", "Choose centrifugal separation for continuous fine particle removal with no filter media.", "Choose mobile systems for field service, fleets, construction, mining, and remote use.", "Choose high-flow skid or container systems for depots, terminals, large tanks, and high-volume transfer."]
+}];
+const productFamilies = ["All", "Mobile & field diesel filtration", "Compact diesel and generator protection", "Industrial oil purification", "Skid-mounted and high-flow systems", "Difficult-fluid and specialty filtration"];
+const products = [["JY-219A", "Mobile & field diesel filtration", "20-40 L/min", "Diesel / aviation kerosene", "Portable diesel purification and fueling unit with 2/5/10/15/20 um cleanable membrane options."], ["JY-M50", "Mobile & field diesel filtration", "30-40 L/min", "Diesel", "Electric mobile diesel purifier with two-stage filtration and 2-3 year membrane life depending on use."], ["JY-E50", "Mobile & field diesel filtration", "40 L/min", "Diesel", "Honda GX160 powered mobile diesel purifier for no-power field sites, with 2-3 year membrane life depending on use."], ["JY-DM50", "Mobile & field diesel filtration", "20-40 L/min", "Diesel", "Mobile diesel metering filtration fueling machine with dual-stage filtration, flow meter, and fueling gun."], ["JY-T32", "Compact diesel and generator protection", "40 L/min", "Diesel", "Compact diesel purifier with no external power, dual-stage filtration, and 2/5/10/15/20 um options."], ["JY-T32A", "Compact diesel and generator protection", "40 L/min", "Diesel", "Industrial diesel filtration system with modular vertical or horizontal installation and backflushable membrane."], ["JY-T100", "Compact diesel and generator protection", "60 L/min", "Diesel", "Diesel filtration and water separator with three-stage filtration and oil-water separation."], ["JY-210", "Compact diesel and generator protection", "0-10 L/min", "Diesel", "Vehicle-grade stainless steel diesel fine filter with 17 membrane elements and 5/10/20 um options."], ["JY-G100", "Industrial oil purification", "10-60 L/min", "Diesel / kerosene / cutting fluid / light hydraulic oil", "Oil filtration system combining magnetic separation, coarse filtration, and membrane polishing."], ["JY-H130", "Industrial oil purification", "10-40 L/min", "Hydraulic / gear / engine oil", "Small mobile lube oil purifier for fill-clean and service-clean applications."], ["JY-H330", "Industrial oil purification", "10-40 L/min", "Hydraulic / gear / turbine / transformer oil", "Industrial lube oil fine purification with emulsified water removal >=95% and water down to <=50 ppm."], ["JY-M50H", "Industrial oil purification", "16-40 L/min", "Diesel / hydraulic / gear / engine oil", "Universal mobile oil purification unit for mixed maintenance teams."], ["JY-DX5", "Skid-mounted and high-flow systems", "5 t/h", "Diesel / aviation kerosene / hydraulic / lube / turbine oil", "Membrane separation fine filtration with >=99% water removal and 3+ year membrane life depending on use."], ["JY-DX40", "Skid-mounted and high-flow systems", "40 m3/h", "Diesel supply chain / lubricating oil applications", "Skid-mounted membrane separation system with 2/5/10/15/25 um options and >=3 year membrane life depending on use."], ["JY-DL60", "Skid-mounted and high-flow systems", "40-60 t/h", "Diesel supply chain", "Large-flow full-flow or dead-end filtration system targeting ISO 4406 14/12/9 in single pass under configured conditions."], ["JY-Q325", "Skid-mounted and high-flow systems", "40 m3/h", "Diesel / aviation kerosene / gasoline-compatible by configuration", "Containerized diesel and multi-media filtration station for fast deployment."], ["JY-A10", "Skid-mounted and high-flow systems", "Up to 12 m3/h", "Diesel / lube / hydraulic / mineral oils", "Modular skid filtration for medium-scale industrial transfer and polishing."], ["JY-A20", "Skid-mounted and high-flow systems", "25 m3/h single unit; 50-150 m3/h cluster", "Diesel / lube / hydraulic / mineral oils", "Modular high-flow cluster for scalable terminal and industrial operation."], ["JY-A30", "Skid-mounted and high-flow systems", "Up to 35 m3/h", "Industrial oils and fuel", "Heavy-duty skid-mounted modular system for high-throughput filtration."], ["JY-DX5-W", "Difficult-fluid and specialty filtration", "5-8 t/h", "High-viscosity / high-solids fluids", "Heavy-duty wedge wire filtration with 50-200 um slots for 10-800 cSt fluids."], ["JY-G100-W", "Difficult-fluid and specialty filtration", "Configured by application", "High-temperature / corrosive / high-viscosity fluids", "Stainless steel wedge wire oil purification with reusable metallic filter elements."], ["JY-DX40-W", "Difficult-fluid and specialty filtration", "Configured by application", "Raw waste oil / acid-washed oil / solvent extracted oil", "Waste oil re-refining front-end protection with wedge wire elements for hydro-finishing protection."], ["JY-DMF5", "Difficult-fluid and specialty filtration", "300 L/h", "High-viscosity / high-SS fluids", "Dynamic membrane filtration with 2-15 um separation for difficult fluid streams."], ["JY-N95", "Difficult-fluid and specialty filtration", "Configured by application", "Industrial liquids", "Automatic centrifugal filtration at 1-5 um with 2200G force and no filter media."], ["JY-F35", "Difficult-fluid and specialty filtration", ">100 m conveying height", "Wind turbine gearbox oil", "Wind turbine gearbox oil change system completing oil change in under 3 hours per turbine with <3% residual oil."]].map(([model, category, flow, media, advantage]) => ({
+  model,
+  category,
+  flow,
+  media,
+  advantage,
+  image: `/images/products/${model.toLowerCase()}.png`,
+  applicationLine: {
+    "JY-DX40": "Skid-mounted membrane system for high-flow diesel and oil polishing.",
+    "JY-DX5": "Compact membrane skid for fuel and oil water-particle removal.",
+    "JY-DL60": "Large-flow diesel filtration for depots and supply chains.",
+    "JY-Q325": "Containerized filtration station for fast deployment.",
+    "JY-H130": "Mobile lube oil purifier for maintenance and fill-clean work.",
+    "JY-G100": "Industrial oil filtration with staged separation and membrane polishing.",
+    "JY-N95": "Automatic centrifugal filtration with no filter media consumables."
+  }[model] || advantage
+}));
+const caseStudies = [{
+  title: "Texas Lubricant Manufacturer Improves Oil Cleanliness and Reduces Rework with JY-DX40",
+  slug: "texas-lubricant-manufacturer-jy-dx40",
+  industry: "Lubricant Manufacturing & Blending",
+  application: "Lubricant blending and terminal filling line filtration",
+  fluid: "Hydraulic oil, gear oil, transmission oil, drilling fluid",
+  system: "4 x JY-DX40 high-precision filtration systems",
+  image: "/images/cases/egf-texas.jpg",
+  background: "Texas-based lubricant manufacturer providing lubricant blending and packaging services.",
+  challenge: "The customer needed improved final oil cleanliness, lower batch rework, longer filling nozzle life, and less unplanned downtime between blending tank outlet and automatic filling line.",
+  metrics: [["ISO cleanliness", "ISO 21/19/16", "ISO 15/13/10"], ["Batch rework rate", "About 5%", "Below 0.2%"], ["Filling nozzle life", "6 months", "12+ months"], ["Annual maintenance cost per machine", "$12,500", "$8,750"], ["Unplanned downtime", "12 hours/month", "2 hours/month"], ["Tank cleaning frequency", "Quarterly", "Annual"]],
+  impact: "The customer initially bought 1 unit, then expanded to 4 units after seeing immediate results."
+}, ...importedCaseStudies];
+const resources = ["How to Choose an Industrial Filtration System", "Traditional Filters vs Regenerable Membrane Systems", "Diesel Contamination: Water, Particles, Gum, and Storage Risk", "How to Maintain Fuel Quality for Backup Generators", "What ISO 4406 Cleanliness Means for Industrial Oil", "When to Use Wedge Wire Filtration", "How Dynamic Membrane Filtration Works", "Filtration System Selection Guide"];
+
+/* src/components/Cards.jsx */
+const iconMap = [ShieldCheck, Layers, Gauge, Factory];
+function ValueCard({
+  item,
+  index = 0
+}) {
+  const Icon = iconMap[index % iconMap.length];
+  return /*#__PURE__*/React.createElement("article", {
+    className: "card-line bg-white p-6 shadow-sm ring-1 ring-line transition hover:-translate-y-1 hover:shadow-industrial"
+  }, /*#__PURE__*/React.createElement(Icon, {
+    className: "mb-5 text-accent",
+    size: 26
+  }), /*#__PURE__*/React.createElement("h3", {
+    className: "text-lg font-bold text-navy"
+  }, item.title), /*#__PURE__*/React.createElement("p", {
+    className: "mt-3 text-sm leading-6 text-slate-600"
+  }, item.text));
+}
+function SolutionCard({
+  item
+}) {
+  return /*#__PURE__*/React.createElement("article", {
+    className: "flex h-full flex-col border border-line bg-white p-6 transition hover:-translate-y-1 hover:shadow-industrial"
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "text-xs font-bold uppercase tracking-[0.16em] text-accent"
+  }, "Application"), /*#__PURE__*/React.createElement("h3", {
+    className: "mt-3 text-xl font-bold text-navy"
+  }, item.title), /*#__PURE__*/React.createElement("p", {
+    className: "mt-3 text-sm leading-6 text-slate-600"
+  }, item.problem), /*#__PURE__*/React.createElement("p", {
+    className: "mt-5 text-sm font-semibold text-slate-700"
+  }, item.useCases[0]), /*#__PURE__*/React.createElement("a", {
+    href: `/solutions/${item.slug}`,
+    className: "mt-auto inline-flex items-center gap-2 pt-6 text-sm font-bold text-accent hover:text-navy"
+  }, "Explore Solution ", /*#__PURE__*/React.createElement(ArrowRight, {
+    size: 16
+  })));
+}
+function IndustryCard({
+  item
+}) {
+  return /*#__PURE__*/React.createElement("a", {
+    href: `/case-studies?industry=${item.slug}`,
+    className: "group relative min-h-[300px] overflow-hidden bg-navy text-white shadow-sm"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "absolute inset-0 image-fallback"
+  }), /*#__PURE__*/React.createElement("img", {
+    src: assetPath(item.image),
+    alt: "",
+    className: "absolute inset-0 h-full w-full object-cover opacity-65 transition duration-300 group-hover:scale-105 group-hover:opacity-25"
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "absolute inset-0 bg-gradient-to-t from-navy via-navy/45 to-transparent"
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "relative flex h-full min-h-[310px] flex-col justify-end p-6"
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "text-xs font-bold uppercase tracking-[0.18em] text-cyan-200"
+  }, "Industry"), /*#__PURE__*/React.createElement("h3", {
+    className: "mt-3 text-2xl font-bold"
+  }, item.title), /*#__PURE__*/React.createElement("p", {
+    className: "mt-3 text-sm leading-6 text-slate-200 line-clamp-2"
+  }, item.pain), /*#__PURE__*/React.createElement("div", {
+    className: "mt-4 overflow-hidden border-t border-white/20 pt-4 opacity-100 transition-all duration-300 lg:max-h-0 lg:pt-0 lg:opacity-0 lg:group-hover:max-h-56 lg:group-hover:pt-4 lg:group-hover:opacity-100"
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "text-sm leading-6 text-slate-200"
+  }, item.solutions.slice(0, 2).join(" / ")), /*#__PURE__*/React.createElement("span", {
+    className: "mt-4 inline-flex text-sm font-bold text-white"
+  }, "View Related Cases"))));
+}
+function ProductCard({
+  item,
+  compact = false
+}) {
+  return /*#__PURE__*/React.createElement("article", {
+    className: "flex h-full flex-col border border-line bg-white p-5 transition hover:-translate-y-1 hover:shadow-industrial"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: `${compact ? "h-52" : "h-36"} overflow-hidden bg-white`
+  }, /*#__PURE__*/React.createElement("img", {
+    src: assetPath(item.image),
+    alt: "",
+    className: "h-full w-full object-contain p-3"
+  })), /*#__PURE__*/React.createElement("p", {
+    className: "mt-5 text-xs font-bold uppercase tracking-[0.15em] text-accent"
+  }, item.category), /*#__PURE__*/React.createElement("h3", {
+    className: "mt-2 text-2xl font-bold text-navy"
+  }, item.model), compact ? /*#__PURE__*/React.createElement("p", {
+    className: "mt-4 text-sm leading-6 text-slate-600"
+  }, item.applicationLine) : /*#__PURE__*/React.createElement("dl", {
+    className: "mt-4 grid gap-3 text-sm"
+  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("dt", {
+    className: "font-bold text-slate-900"
+  }, "Flow range"), /*#__PURE__*/React.createElement("dd", {
+    className: "mt-1 text-slate-600"
+  }, item.flow)), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("dt", {
+    className: "font-bold text-slate-900"
+  }, "Media"), /*#__PURE__*/React.createElement("dd", {
+    className: "mt-1 text-slate-600"
+  }, item.media))), !compact && /*#__PURE__*/React.createElement("p", {
+    className: "mt-4 text-sm leading-6 text-slate-600"
+  }, item.advantage), /*#__PURE__*/React.createElement("a", {
+    href: compact ? "/products" : "/contact",
+    className: "mt-auto inline-flex items-center gap-2 pt-5 text-sm font-bold text-accent hover:text-navy"
+  }, compact ? "View Product" : "Ask for Configuration", " ", /*#__PURE__*/React.createElement(ArrowRight, {
+    size: 16
+  })));
+}
+function TechnologyCard({
+  item
+}) {
+  return /*#__PURE__*/React.createElement("a", {
+    href: `/technology-blog/${item.slug}`,
+    className: "block h-full border border-line bg-white p-6 transition hover:-translate-y-1 hover:shadow-industrial"
+  }, item.image && /*#__PURE__*/React.createElement("div", {
+    className: "mb-5 h-40 overflow-hidden bg-slate-200"
+  }, /*#__PURE__*/React.createElement("img", {
+    src: assetPath(item.image),
+    alt: "",
+    className: "h-full w-full object-cover"
+  })), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs font-bold uppercase tracking-[0.15em] text-accent"
+  }, "Technology"), /*#__PURE__*/React.createElement("h3", {
+    className: "mt-3 text-xl font-bold text-navy"
+  }, item.title), /*#__PURE__*/React.createElement("p", {
+    className: "mt-3 text-sm leading-6 text-slate-600"
+  }, item.summary), /*#__PURE__*/React.createElement("span", {
+    className: "mt-5 inline-flex items-center gap-2 text-sm font-bold text-accent"
+  }, "Read More ", /*#__PURE__*/React.createElement(ArrowRight, {
+    size: 16
+  })));
+}
+function CaseStudyCard({
+  item,
+  featured = false
+}) {
+  return /*#__PURE__*/React.createElement("article", {
+    className: `border border-line bg-white ${featured ? "grid lg:grid-cols-[0.85fr_1.15fr]" : ""}`
+  }, /*#__PURE__*/React.createElement("div", {
+    className: `image-fallback overflow-hidden ${featured ? "min-h-[340px]" : "h-44"}`
+  }, /*#__PURE__*/React.createElement("img", {
+    src: assetPath(item.image),
+    alt: "",
+    className: "h-full w-full object-cover opacity-75 mix-blend-overlay"
+  })), /*#__PURE__*/React.createElement("div", {
+    className: featured ? "p-6 lg:p-8" : "p-5"
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "text-[11px] font-bold uppercase tracking-[0.16em] text-accent"
+  }, item.industry), /*#__PURE__*/React.createElement("h3", {
+    className: `mt-3 font-bold leading-tight text-navy ${featured ? "text-2xl" : "text-lg"}`
+  }, item.title), /*#__PURE__*/React.createElement("p", {
+    className: `mt-3 text-slate-600 ${featured ? "text-sm leading-6" : "text-[13px] leading-5"}`
+  }, item.challenge), /*#__PURE__*/React.createElement("div", {
+    className: `mt-5 grid gap-3 ${featured ? "sm:grid-cols-3" : "grid-cols-1"}`
+  }, item.metrics.slice(0, 3).map(([label, before, after]) => /*#__PURE__*/React.createElement(MetricBlock, {
+    key: label,
+    label: label,
+    value: after,
+    sub: before ? `Before: ${before}` : ""
+  }))), /*#__PURE__*/React.createElement("a", {
+    href: `/case-studies/${item.slug}`,
+    className: "mt-5 inline-flex items-center gap-2 text-sm font-bold text-accent hover:text-navy"
+  }, "View Case Study ", /*#__PURE__*/React.createElement(ArrowRight, {
+    size: 16
+  }))));
+}
+function MetricBlock({
+  label,
+  value,
+  sub
+}) {
+  return /*#__PURE__*/React.createElement("div", {
+    className: "border-l-2 border-accent bg-fog p-3"
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "text-[10px] font-bold uppercase tracking-[0.14em] text-slate-500"
+  }, label), /*#__PURE__*/React.createElement("p", {
+    className: "mt-2 text-sm font-bold leading-5 text-navy md:text-base"
+  }, value), sub && /*#__PURE__*/React.createElement("p", {
+    className: "mt-1 text-xs text-slate-600"
+  }, sub));
+}
+function CTASection({
+  title = "Not Sure Which System Fits Your Application?",
+  copy = "Send us your fluid type, flow rate, contamination challenge, and operating environment. Our team will recommend a system configuration based on your process needs.",
+  primary = "Request Consultation",
+  secondary = "Submit Application Details"
+}) {
+  return /*#__PURE__*/React.createElement("section", {
+    className: "bg-navy px-5 py-14 text-white lg:px-8"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "mx-auto flex max-w-7xl flex-col gap-6 md:flex-row md:items-center md:justify-between"
+  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h2", {
+    className: "text-3xl font-bold"
+  }, title), /*#__PURE__*/React.createElement("p", {
+    className: "mt-4 max-w-3xl leading-7 text-slate-300"
+  }, copy)), /*#__PURE__*/React.createElement("div", {
+    className: "flex shrink-0 flex-col gap-3 sm:flex-row"
+  }, /*#__PURE__*/React.createElement("a", {
+    href: "/contact",
+    className: "bg-accent px-5 py-3 text-center text-sm font-bold text-white hover:bg-navy hover:ring-1 hover:ring-white"
+  }, primary), /*#__PURE__*/React.createElement("a", {
+    href: "/contact",
+    className: "border border-white/25 px-5 py-3 text-center text-sm font-bold text-white hover:bg-white hover:text-navy"
+  }, secondary))));
+}
+function FilterTabs({
+  items,
+  active,
+  onChange
+}) {
+  return /*#__PURE__*/React.createElement("div", {
+    className: "flex gap-2 overflow-x-auto pb-2"
+  }, items.map(item => /*#__PURE__*/React.createElement("button", {
+    className: `shrink-0 border px-3 py-2 text-xs font-bold transition md:text-sm ${active === item ? "border-navy bg-navy text-white" : "border-line bg-white text-slate-700 hover:border-accent hover:text-accent"}`,
+    key: item,
+    onClick: () => onChange(item)
+  }, item)));
+}
+
+/* src/components/HeroSection.jsx */
+function HeroSection({
+  eyebrow,
+  title,
+  copy,
+  image = "/images/hero/hero-filtration-system.jpg",
+  primary = "Request a Technical Consultation",
+  secondary = "Explore Solutions",
+  compact = false
+}) {
+  if (!compact) {
+    return /*#__PURE__*/React.createElement("section", {
+      className: "relative min-h-[740px] overflow-hidden bg-navy text-white md:min-h-[760px]"
+    }, /*#__PURE__*/React.createElement("img", {
+      src: assetPath(image),
+      alt: "",
+      className: "absolute inset-0 h-full w-full object-cover"
+    }), /*#__PURE__*/React.createElement("div", {
+      className: "absolute inset-0 bg-black/45"
+    }), /*#__PURE__*/React.createElement("div", {
+      className: "absolute inset-0 bg-gradient-to-r from-black/88 via-black/68 to-black/35"
+    }), /*#__PURE__*/React.createElement("div", {
+      className: "technical-grid absolute inset-0 opacity-45"
+    }), /*#__PURE__*/React.createElement("div", {
+      className: "relative mx-auto flex min-h-[740px] max-w-7xl items-center px-5 pt-20 md:min-h-[760px] lg:px-8"
+    }, /*#__PURE__*/React.createElement("div", {
+      className: "max-w-2xl"
+    }, eyebrow && /*#__PURE__*/React.createElement("p", {
+      className: "mb-5 text-sm font-semibold uppercase tracking-[0.28em] text-white/70"
+    }, eyebrow), /*#__PURE__*/React.createElement("div", {
+      className: "mb-6 h-[3px] w-56 bg-accent"
+    }), /*#__PURE__*/React.createElement("h1", {
+      className: "max-w-3xl text-4xl font-bold leading-[1.08] tracking-tight md:text-6xl"
+    }, title), /*#__PURE__*/React.createElement("p", {
+      className: "mt-6 max-w-xl text-base leading-8 text-white/82 md:text-lg"
+    }, copy), /*#__PURE__*/React.createElement("div", {
+      className: "mt-9 flex flex-col gap-3 sm:flex-row"
+    }, /*#__PURE__*/React.createElement("a", {
+      href: primary.includes("Explore") ? "/solutions" : "/contact",
+      className: "inline-flex items-center justify-center gap-2 rounded-full border border-white/45 bg-white/10 px-7 py-3 text-xs font-bold uppercase tracking-[0.08em] text-white transition hover:border-white hover:bg-white hover:text-navy"
+    }, primary, " ", /*#__PURE__*/React.createElement(ArrowRight, {
+      size: 17
+    })), /*#__PURE__*/React.createElement("a", {
+      href: secondary.includes("Products") ? "/products" : "/solutions",
+      className: "inline-flex items-center justify-center rounded-full border border-white/45 px-7 py-3 text-xs font-bold uppercase tracking-[0.08em] text-white transition hover:border-accent hover:bg-accent"
+    }, secondary)))));
+  }
+  return /*#__PURE__*/React.createElement("section", {
+    className: "relative overflow-hidden bg-navy py-16 text-white"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "technical-grid relative mx-auto grid max-w-7xl gap-10 px-5 lg:grid-cols-[0.92fr_1.08fr] lg:items-center lg:px-8"
+  }, /*#__PURE__*/React.createElement("div", null, eyebrow && /*#__PURE__*/React.createElement("p", {
+    className: "mb-5 border-l-2 border-accent pl-4 text-sm font-semibold uppercase tracking-[0.22em] text-white/65"
+  }, eyebrow), /*#__PURE__*/React.createElement("h1", {
+    className: `${compact ? "text-4xl" : "text-4xl md:text-6xl"} max-w-4xl font-bold leading-tight tracking-tight`
+  }, title), /*#__PURE__*/React.createElement("p", {
+    className: "mt-6 max-w-2xl text-lg leading-8 text-slate-300"
+  }, copy), /*#__PURE__*/React.createElement("div", {
+    className: "mt-8 flex flex-col gap-3 sm:flex-row"
+  }, /*#__PURE__*/React.createElement("a", {
+    href: primary.includes("Explore") ? "/solutions" : "/contact",
+    className: "inline-flex items-center justify-center gap-2 bg-white px-5 py-3 text-sm font-bold text-navy transition hover:bg-accent hover:text-white"
+  }, primary, " ", /*#__PURE__*/React.createElement(ArrowRight, {
+    size: 17
+  })), /*#__PURE__*/React.createElement("a", {
+    href: secondary.includes("Products") ? "/products" : "/solutions",
+    className: "inline-flex items-center justify-center border border-white/25 px-5 py-3 text-sm font-bold text-white transition hover:border-blue hover:text-white"
+  }, secondary))), /*#__PURE__*/React.createElement("div", {
+    className: "relative min-h-[320px] overflow-hidden border border-white/10 bg-slate-800 shadow-industrial"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "absolute inset-0 image-fallback"
+  }), /*#__PURE__*/React.createElement("img", {
+    src: assetPath(image),
+    alt: "",
+    className: "absolute inset-0 h-full w-full object-cover mix-blend-overlay"
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "absolute inset-x-0 bottom-0 border-t border-white/15 bg-navy/75 p-5 backdrop-blur"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-3 gap-4 text-xs uppercase tracking-[0.14em] text-slate-300"
+  }, /*#__PURE__*/React.createElement("span", null, "Field proven"), /*#__PURE__*/React.createElement("span", null, "Cleanable media"), /*#__PURE__*/React.createElement("span", null, "Skid systems"))))));
+}
+
+/* src/components/Header.jsx */
+function Header() {
+  const [open, setOpen] = useState(false);
+  const path = window.location.protocol === "file:" ? (window.location.hash.replace(/^#/, "").split("?")[0] || "/").replace(/\/$/, "") || "/" : window.location.pathname;
+  const isHome = path === "/";
+  return /*#__PURE__*/React.createElement("header", {
+    className: `${isHome ? "absolute left-0 right-0 top-0 border-white/10 bg-black/20 text-white" : "sticky top-0 border-slate-200 bg-white/95 text-navy"} z-50 border-b backdrop-blur`
+  }, /*#__PURE__*/React.createElement("a", {
+    className: "skip-link",
+    href: "#main"
+  }, "Skip to content"), /*#__PURE__*/React.createElement("div", {
+    className: "mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8"
+  }, /*#__PURE__*/React.createElement("a", {
+    href: "/",
+    className: "flex items-center gap-3"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: `${isHome ? "bg-white text-navy" : "bg-navy text-white"} grid h-10 w-10 place-items-center text-sm font-bold`
+  }, "JY"), /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("span", {
+    className: `block text-base font-bold tracking-wide ${isHome ? "text-white" : "text-navy"}`
+  }, "Jingyuan"), /*#__PURE__*/React.createElement("span", {
+    className: `block text-xs uppercase tracking-[0.18em] ${isHome ? "text-white/70" : "text-steel"}`
+  }, "Filtration Systems"))), /*#__PURE__*/React.createElement("nav", {
+    className: "hidden items-center gap-1 lg:flex"
+  }, navItems.map(([label, href]) => /*#__PURE__*/React.createElement("a", {
+    key: href,
+    href: href,
+    className: `px-3 py-2 text-sm font-medium transition hover:bg-fog hover:text-navy ${path === href || href === "/case-studies" && path.startsWith("/industries") || href === "/technology-blog" && path.startsWith("/technology") ? `border-b-2 border-accent ${isHome ? "text-white" : "text-navy"}` : `border-b-2 border-transparent ${isHome ? "text-white/85 hover:text-navy" : "text-slate-700"}`}`
+  }, label))), /*#__PURE__*/React.createElement("a", {
+    href: "/contact",
+    className: `${isHome ? "border border-white/40 bg-white/10 text-white hover:bg-white hover:text-navy" : "bg-navy text-white hover:bg-accent"} hidden px-4 py-2 text-sm font-semibold transition lg:inline-flex`
+  }, "Request Consultation"), /*#__PURE__*/React.createElement("button", {
+    className: `${isHome ? "border-white/35 text-white" : "border-line text-navy"} grid h-10 w-10 place-items-center border lg:hidden`,
+    onClick: () => setOpen(!open),
+    "aria-label": "Toggle navigation"
+  }, open ? /*#__PURE__*/React.createElement(X, {
+    size: 20
+  }) : /*#__PURE__*/React.createElement(Menu, {
+    size: 20
+  }))), open && /*#__PURE__*/React.createElement("nav", {
+    className: "border-t border-line bg-white px-5 py-4 lg:hidden"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-1"
+  }, navItems.map(([label, href]) => /*#__PURE__*/React.createElement("a", {
+    key: href,
+    href: href,
+    className: "px-3 py-3 text-sm font-semibold text-slate-800 hover:bg-fog"
+  }, label)))));
+}
+
+/* src/components/Footer.jsx */
+function Footer() {
+  return /*#__PURE__*/React.createElement("footer", {
+    className: "bg-navy text-white"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "mx-auto grid max-w-7xl gap-10 px-5 py-12 md:grid-cols-4 lg:px-8"
+  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("p", {
+    className: "text-lg font-bold"
+  }, "Jingyuan"), /*#__PURE__*/React.createElement("p", {
+    className: "mt-3 text-sm leading-6 text-slate-300"
+  }, "Industrial filtration systems for diesel, lubricating oil, fuel storage, high-flow transfer, mobile field service, and difficult fluids.")), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("p", {
+    className: "mb-4 text-sm font-semibold uppercase tracking-[0.16em] text-slate-400"
+  }, "Solutions"), /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-2"
+  }, solutions.slice(0, 5).map(item => /*#__PURE__*/React.createElement("a", {
+    className: "text-sm text-slate-300 hover:text-white",
+    href: `/solutions/${item.slug}`,
+    key: item.slug
+  }, item.title)))), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("p", {
+    className: "mb-4 text-sm font-semibold uppercase tracking-[0.16em] text-slate-400"
+  }, "Industries"), /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-2"
+  }, industries.slice(0, 5).map(item => /*#__PURE__*/React.createElement("a", {
+    className: "text-sm text-slate-300 hover:text-white",
+    href: `/industries/${item.slug}`,
+    key: item.slug
+  }, item.title)))), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("p", {
+    className: "mb-4 text-sm font-semibold uppercase tracking-[0.16em] text-slate-400"
+  }, "Navigate"), /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-2 gap-2"
+  }, navItems.map(([label, href]) => /*#__PURE__*/React.createElement("a", {
+    className: "text-sm text-slate-300 hover:text-white",
+    href: href,
+    key: href
+  }, label))))), /*#__PURE__*/React.createElement("div", {
+    className: "border-t border-white/10 px-5 py-5 text-center text-xs text-slate-400"
+  }, "\xA9 2026 Jingyuan. Technical filtration systems for industrial operations."));
+}
+
+/* src/pages/Home.jsx */
+const proofItems = ["Multi-year membrane service life", "Industrial fuel & oil applications", "Custom skid and mobile systems", "North America-ready applications"];
+const featuredProducts = ["JY-DX40", "JY-DX5", "JY-DL60", "JY-Q325", "JY-H130", "JY-G100", "JY-N95"];
+function Home() {
+  const featured = products.filter(item => featuredProducts.includes(item.model));
+  const insightCards = technologies.filter(item => item.slug !== "selection-guide").slice(0, 4);
+  return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(HeroSection, {
+    eyebrow: "Jingyuan industrial filtration",
+    title: "Industrial Filtration Systems Built for Long-Term Operation",
+    copy: "Jingyuan designs filtration systems for diesel, oil, fuel storage, and difficult fluids, helping industrial operators reduce maintenance, downtime, and consumable cost.",
+    image: "/images/hero/hero-filtration-system.jpg",
+    primary: "Explore Solutions",
+    secondary: "View Products"
+  }), /*#__PURE__*/React.createElement(ProofStrip, null), /*#__PURE__*/React.createElement(Section, {
+    title: "Built from Years of Field Experience",
+    eyebrow: "About Jingyuan",
+    compact: true
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:items-start"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "max-w-md"
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "text-lg leading-8 text-slate-700"
+  }, "Jingyuan was built around a simple idea: filtration should make industrial operations easier, not add another maintenance burden. With years of experience in fuel, oil, and difficult-fluid applications, our team designs systems around real operating conditions, from mobile field service to plant-side purification and high-flow transfer environments."), /*#__PURE__*/React.createElement("a", {
+    href: "/about",
+    className: "mt-7 inline-flex items-center gap-2 border-b-2 border-accent pb-1 text-sm font-bold text-navy"
+  }, "Learn More About Jingyuan ", /*#__PURE__*/React.createElement(ArrowRight, {
+    size: 16
+  }))), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {
+    className: "aspect-[16/8] overflow-hidden bg-white shadow-sm"
+  }, /*#__PURE__*/React.createElement("img", {
+    src: assetPath("/images/company/factory-or-team.png"),
+    alt: "",
+    className: "h-full w-full object-cover"
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "mt-5 grid grid-cols-2 gap-x-8 gap-y-4 border-t-2 border-navy pt-6 text-sm font-bold text-navy md:grid-cols-4"
+  }, /*#__PURE__*/React.createElement("span", null, "Field service"), /*#__PURE__*/React.createElement("span", null, "Plant purification"), /*#__PURE__*/React.createElement("span", null, "Bulk transfer"), /*#__PURE__*/React.createElement("span", null, "Difficult fluids"))))), /*#__PURE__*/React.createElement(Section, {
+    title: "Industries We Serve",
+    intro: "Explore how filtration challenges change across industries, and view related case studies.",
+    compact: true,
+    className: "bg-white"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-5 md:grid-cols-2 lg:grid-cols-4"
+  }, industries.map(item => /*#__PURE__*/React.createElement(IndustryCard, {
+    item: item,
+    key: item.slug
+  })))), /*#__PURE__*/React.createElement(Section, {
+    title: "Solutions by Application",
+    intro: "Five entry points for the most common industrial filtration challenges.",
+    compact: true
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-5 md:grid-cols-2 xl:grid-cols-5"
+  }, solutions.map(item => /*#__PURE__*/React.createElement(SolutionCard, {
+    item: item,
+    key: item.slug
+  }))), /*#__PURE__*/React.createElement(SectionCTA, {
+    href: "/solutions",
+    label: "Explore All Solutions"
+  })), /*#__PURE__*/React.createElement("section", {
+    className: "relative overflow-hidden bg-navy px-5 py-16 text-white lg:px-8 lg:py-20"
+  }, /*#__PURE__*/React.createElement("img", {
+    src: assetPath("/images/company/filter-production.jpg"),
+    alt: "",
+    className: "absolute inset-0 h-full w-full object-cover opacity-35"
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "absolute inset-0 bg-black/62"
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "relative mx-auto max-w-7xl"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "mb-10 max-w-3xl"
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "mb-3 text-xs font-bold uppercase tracking-[0.18em] text-white/70"
+  }, "Knowledge Center"), /*#__PURE__*/React.createElement("h2", {
+    className: "text-3xl font-bold md:text-4xl"
+  }, "Technical Insights"), /*#__PURE__*/React.createElement("div", {
+    className: "mt-5 h-[2px] w-56 bg-white"
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-5 md:grid-cols-2 lg:grid-cols-4"
+  }, insightCards.map(item => /*#__PURE__*/React.createElement(TechnologyCard, {
+    item: item,
+    key: item.slug
+  }))))), /*#__PURE__*/React.createElement(Section, {
+    title: "Featured Systems",
+    intro: "Representative systems across skid, mobile, high-flow, and media-free filtration platforms.",
+    compact: true
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "-mx-5 flex snap-x gap-5 overflow-x-auto px-5 pb-4 lg:mx-0 lg:px-0"
+  }, featured.map(item => /*#__PURE__*/React.createElement("div", {
+    className: "w-[280px] shrink-0 snap-start sm:w-[320px]",
+    key: item.model
+  }, /*#__PURE__*/React.createElement(ProductCard, {
+    item: item,
+    compact: true
+  })))), /*#__PURE__*/React.createElement(SectionCTA, {
+    href: "/products",
+    label: "View All Products"
+  })), /*#__PURE__*/React.createElement(Section, {
+    title: "Featured Case Study",
+    compact: true,
+    className: "bg-white"
+  }, /*#__PURE__*/React.createElement(FeaturedCaseStudy, null)), /*#__PURE__*/React.createElement(CTASection, {
+    copy: "Send us your fluid type, flow rate, contamination issue, and operating environment. Our team can help recommend the right system configuration."
+  }));
+}
+function FeaturedCaseStudy() {
+  const study = caseStudies[0];
+  const metrics = [["ISO cleanliness", "ISO 21/19/16 -> ISO 15/13/10"], ["Rework rate", "About 5% -> below 0.2%"], ["Deployment", "Expanded from 1 unit to 4 systems"]];
+  return /*#__PURE__*/React.createElement("article", {
+    className: "grid overflow-hidden border border-line bg-white lg:grid-cols-[1fr_1.1fr]"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "image-fallback min-h-[320px]"
+  }, /*#__PURE__*/React.createElement("img", {
+    src: assetPath(study.image),
+    alt: "",
+    className: "h-full w-full object-cover opacity-80 mix-blend-overlay"
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "p-6 lg:p-9"
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "text-xs font-bold uppercase tracking-[0.18em] text-accent"
+  }, "Case Study"), /*#__PURE__*/React.createElement("h3", {
+    className: "mt-3 max-w-2xl text-3xl font-bold leading-tight text-navy"
+  }, "Texas Lubricant Manufacturer Improves Oil Cleanliness and Reduces Rework"), /*#__PURE__*/React.createElement("p", {
+    className: "mt-4 max-w-2xl leading-7 text-slate-600"
+  }, "JY-DX40 systems were installed from blending tank outlet to automatic filling line to improve final oil cleanliness and reduce rework."), /*#__PURE__*/React.createElement("div", {
+    className: "mt-6 grid gap-3 sm:grid-cols-3"
+  }, metrics.map(([label, value]) => /*#__PURE__*/React.createElement("div", {
+    className: "border-l-2 border-accent bg-fog p-4",
+    key: label
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "text-xs font-bold uppercase tracking-[0.14em] text-steel"
+  }, label), /*#__PURE__*/React.createElement("p", {
+    className: "mt-2 text-base font-bold text-navy"
+  }, value)))), /*#__PURE__*/React.createElement("a", {
+    href: `/case-studies/${study.slug}`,
+    className: "mt-7 inline-flex items-center gap-2 bg-navy px-5 py-3 text-sm font-bold text-white transition hover:bg-accent"
+  }, "View Case Study ", /*#__PURE__*/React.createElement(ArrowRight, {
+    size: 16
+  }))));
+}
+function ProofStrip() {
+  return /*#__PURE__*/React.createElement("section", {
+    className: "border-b border-line bg-white px-5 lg:px-8"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "mx-auto grid max-w-7xl gap-0 md:grid-cols-4"
+  }, proofItems.map((item, index) => /*#__PURE__*/React.createElement("div", {
+    className: "border-line py-6 md:border-l md:px-6 first:md:border-l-0",
+    key: item
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "text-xs font-bold uppercase tracking-[0.18em] text-steel"
+  }, "0", index + 1), /*#__PURE__*/React.createElement("p", {
+    className: "mt-2 text-sm font-bold text-navy"
+  }, item)))));
+}
+function SectionCTA({
+  href,
+  label
+}) {
+  return /*#__PURE__*/React.createElement("div", {
+    className: "mt-8"
+  }, /*#__PURE__*/React.createElement("a", {
+    href: href,
+    className: "inline-flex items-center gap-2 bg-navy px-5 py-3 text-sm font-bold text-white transition hover:bg-accent"
+  }, label, " ", /*#__PURE__*/React.createElement(ArrowRight, {
+    size: 16
+  })));
+}
+function Section({
+  title,
+  intro,
+  children,
+  className = "",
+  eyebrow = "Jingyuan",
+  compact = false
+}) {
+  return /*#__PURE__*/React.createElement("section", {
+    className: `px-5 ${compact ? "py-12 lg:py-16" : "py-14 lg:py-20"} lg:px-8 ${className}`
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "mx-auto max-w-7xl"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "mb-8 max-w-3xl"
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "mb-3 text-xs font-bold uppercase tracking-[0.18em] text-accent"
+  }, eyebrow), /*#__PURE__*/React.createElement("h2", {
+    className: "text-3xl font-bold tracking-tight text-navy md:text-4xl"
+  }, title), intro && /*#__PURE__*/React.createElement("p", {
+    className: "mt-4 leading-7 text-slate-600"
+  }, intro)), children));
+}
+
+/* src/pages/Solutions.jsx */
+function SolutionsPage() {
+  return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(HeroSection, {
+    compact: true,
+    eyebrow: "Solutions",
+    title: "Application-Focused Filtration Systems",
+    copy: "Choose by the operating problem first: field filtration, in-plant oil purification, fuel storage, high-flow transfer, or difficult fluids."
+  }), /*#__PURE__*/React.createElement(Section, {
+    title: "Solutions by Application"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-5 md:grid-cols-2 lg:grid-cols-3"
+  }, solutions.map(item => /*#__PURE__*/React.createElement(SolutionCard, {
+    item: item,
+    key: item.slug
+  })))), /*#__PURE__*/React.createElement(CTASection, null));
+}
+function SolutionDetail({
+  solution
+}) {
+  if (!solution) return null;
+  const relatedTech = technologies.filter(tech => solution.technologies.includes(tech.title));
+  const relatedIndustries = industries.filter(industry => solution.industries.includes(industry.title));
+  const blocks = [["Problem", solution.detail.problem], ["Why traditional filtration falls short", solution.detail.traditional], ["Jingyuan solution approach", solution.detail.approach]];
+  return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(HeroSection, {
+    compact: true,
+    eyebrow: "Solution",
+    title: solution.title,
+    copy: solution.problem,
+    primary: "Submit Application Details",
+    secondary: "View Products"
+  }), /*#__PURE__*/React.createElement(Section, {
+    title: "Application Overview"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-5 lg:grid-cols-3"
+  }, blocks.map(([title, text]) => /*#__PURE__*/React.createElement("article", {
+    className: "border border-line bg-white p-6",
+    key: title
+  }, /*#__PURE__*/React.createElement("h2", {
+    className: "text-xl font-bold text-navy"
+  }, title), /*#__PURE__*/React.createElement("p", {
+    className: "mt-4 leading-7 text-slate-600"
+  }, text))))), /*#__PURE__*/React.createElement(Section, {
+    title: "Relevant Technologies",
+    className: "bg-white"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-5 md:grid-cols-2"
+  }, relatedTech.map(tech => /*#__PURE__*/React.createElement("a", {
+    className: "border border-line bg-fog p-6 hover:shadow-industrial",
+    href: `/technology/${tech.slug}`,
+    key: tech.slug
+  }, /*#__PURE__*/React.createElement("h3", {
+    className: "text-xl font-bold text-navy"
+  }, tech.title), /*#__PURE__*/React.createElement("p", {
+    className: "mt-3 leading-7 text-slate-600"
+  }, tech.summary))))), /*#__PURE__*/React.createElement(Section, {
+    title: "Recommended Product Families"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-5 md:grid-cols-2 lg:grid-cols-3"
+  }, solution.detail.families.map(family => /*#__PURE__*/React.createElement("div", {
+    className: "border border-line bg-white p-6",
+    key: family
+  }, /*#__PURE__*/React.createElement("h3", {
+    className: "text-xl font-bold text-navy"
+  }, family), /*#__PURE__*/React.createElement("p", {
+    className: "mt-3 text-sm leading-6 text-slate-600"
+  }, "Recommended models: ", solution.products.join(", ")))))), /*#__PURE__*/React.createElement(Section, {
+    title: "Related Industries and Case Studies",
+    className: "bg-white"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-5 md:grid-cols-2"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "border border-line bg-fog p-6"
+  }, /*#__PURE__*/React.createElement("h3", {
+    className: "font-bold text-navy"
+  }, "Related industries"), /*#__PURE__*/React.createElement("div", {
+    className: "mt-4 flex flex-wrap gap-2"
+  }, relatedIndustries.map(item => /*#__PURE__*/React.createElement("a", {
+    className: "bg-white px-3 py-2 text-sm font-semibold text-accent",
+    href: `/industries/${item.slug}`,
+    key: item.slug
+  }, item.title)))), /*#__PURE__*/React.createElement("div", {
+    className: "border border-line bg-fog p-6"
+  }, /*#__PURE__*/React.createElement("h3", {
+    className: "font-bold text-navy"
+  }, "Related case studies"), /*#__PURE__*/React.createElement("p", {
+    className: "mt-4 text-sm leading-6 text-slate-600"
+  }, solution.detail.cases.length ? solution.detail.cases.join(", ") : "No public case study is attached yet. Contact Jingyuan for comparable application references.")))), /*#__PURE__*/React.createElement(CTASection, null));
+}
+
+/* src/pages/Industries.jsx */
+function IndustriesPage() {
+  return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(HeroSection, {
+    compact: true,
+    eyebrow: "Industries",
+    title: "Filtration for High-Accountability Industrial Operations",
+    copy: "Industry pages focus on where the contamination risk shows up, what it can cost, and which Jingyuan systems fit the operating environment."
+  }), /*#__PURE__*/React.createElement(Section, {
+    title: "Industries We Serve"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-5 md:grid-cols-2 lg:grid-cols-4"
+  }, industries.map(item => /*#__PURE__*/React.createElement(IndustryCard, {
+    item: item,
+    key: item.slug
+  })))), /*#__PURE__*/React.createElement(CTASection, null));
+}
+function IndustryDetail({
+  industry
+}) {
+  if (!industry) return null;
+  const risks = ["Contaminated fluid can shorten component life and increase maintenance frequency.", "Unexpected filter changeout can interrupt production, fueling, or standby readiness.", "Poor cleanliness control can create rework, quality claims, or downstream equipment risk."];
+  return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(HeroSection, {
+    compact: true,
+    eyebrow: "Industry",
+    title: industry.title,
+    copy: industry.pain,
+    image: industry.image,
+    primary: "Discuss This Application",
+    secondary: "View Solutions"
+  }), /*#__PURE__*/React.createElement(Section, {
+    title: "Industry-Specific Problem"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-5 lg:grid-cols-3"
+  }, /*#__PURE__*/React.createElement("article", {
+    className: "border border-line bg-white p-6 lg:col-span-2"
+  }, /*#__PURE__*/React.createElement("h2", {
+    className: "text-xl font-bold text-navy"
+  }, "Operating challenge"), /*#__PURE__*/React.createElement("p", {
+    className: "mt-4 leading-7 text-slate-600"
+  }, industry.pain)), /*#__PURE__*/React.createElement("article", {
+    className: "border border-line bg-white p-6"
+  }, /*#__PURE__*/React.createElement("h2", {
+    className: "text-xl font-bold text-navy"
+  }, "Recommended products"), /*#__PURE__*/React.createElement("p", {
+    className: "mt-4 leading-7 text-slate-600"
+  }, industry.products.join(", "))))), /*#__PURE__*/React.createElement(Section, {
+    title: "Operational Risks",
+    className: "bg-white"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-5 md:grid-cols-3"
+  }, risks.map(risk => /*#__PURE__*/React.createElement("div", {
+    className: "border border-line bg-fog p-6 leading-7 text-slate-700",
+    key: risk
+  }, risk)))), /*#__PURE__*/React.createElement(Section, {
+    title: "Relevant Jingyuan Solutions"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-5 md:grid-cols-2"
+  }, industry.solutions.map(solution => /*#__PURE__*/React.createElement("div", {
+    className: "border border-line bg-white p-6",
+    key: solution
+  }, /*#__PURE__*/React.createElement("h3", {
+    className: "text-xl font-bold text-navy"
+  }, solution), /*#__PURE__*/React.createElement("p", {
+    className: "mt-3 text-sm text-slate-600"
+  }, "Configured according to fluid type, flow rate, contamination load, and installation environment."))))), /*#__PURE__*/React.createElement(Section, {
+    title: "Related Technologies and Case Studies",
+    className: "bg-white"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-5 md:grid-cols-2"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "border border-line bg-fog p-6"
+  }, /*#__PURE__*/React.createElement("h3", {
+    className: "font-bold text-navy"
+  }, "Related technologies"), /*#__PURE__*/React.createElement("p", {
+    className: "mt-4 text-slate-600"
+  }, industry.technologies.join(", "))), /*#__PURE__*/React.createElement("div", {
+    className: "border border-line bg-fog p-6"
+  }, /*#__PURE__*/React.createElement("h3", {
+    className: "font-bold text-navy"
+  }, "Related case studies"), /*#__PURE__*/React.createElement("p", {
+    className: "mt-4 text-slate-600"
+  }, industry.cases.length ? industry.cases.join(", ") : "Application references available during technical consultation.")))), /*#__PURE__*/React.createElement(CTASection, null));
+}
+
+/* src/pages/Technology.jsx */
+function TechnologyPage() {
+  return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(HeroSection, {
+    compact: true,
+    eyebrow: "Technology Blog",
+    title: "Technical Insights",
+    copy: "Educational articles on membrane filtration, wedge wire systems, dynamic membrane filtration, centrifugal separation, and system selection."
+  }), /*#__PURE__*/React.createElement(Section, {
+    title: "Technical Articles"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-5 md:grid-cols-2 lg:grid-cols-3"
+  }, technologies.map(item => /*#__PURE__*/React.createElement(TechnologyCard, {
+    item: item,
+    key: item.slug
+  })))), /*#__PURE__*/React.createElement(CTASection, null));
+}
+function TechnologyDetail({
+  technology
+}) {
+  if (!technology) return null;
+  return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(HeroSection, {
+    compact: true,
+    eyebrow: "Technology Blog",
+    title: technology.title,
+    copy: technology.summary,
+    primary: "Ask About This Technology",
+    secondary: "View Selection Guide"
+  }), /*#__PURE__*/React.createElement(Section, {
+    title: "How It Works"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-4 lg:grid-cols-2"
+  }, technology.points.map(point => /*#__PURE__*/React.createElement("div", {
+    className: "border border-line bg-white p-6 leading-7 text-slate-700",
+    key: point
+  }, point)))), /*#__PURE__*/React.createElement(Section, {
+    title: "Business Value",
+    className: "bg-white"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-5 md:grid-cols-3"
+  }, ["Lower consumable spending", "Less maintenance labor", "More predictable operation"].map(item => /*#__PURE__*/React.createElement("article", {
+    className: "border border-line bg-fog p-6",
+    key: item
+  }, /*#__PURE__*/React.createElement("h3", {
+    className: "text-xl font-bold text-navy"
+  }, item), /*#__PURE__*/React.createElement("p", {
+    className: "mt-3 text-sm leading-6 text-slate-600"
+  }, "Technology is selected according to fluid behavior and contamination load so the system supports cleaner output and lower operating burden."))))), /*#__PURE__*/React.createElement(CTASection, null));
+}
+
+/* src/pages/Products.jsx */
+function ProductsPage() {
+  const [active, setActive] = useState("All");
+  const filtered = useMemo(() => active === "All" ? products : products.filter(item => item.category === active), [active]);
+  return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(HeroSection, {
+    compact: true,
+    eyebrow: "Products",
+    title: "Filtration Systems for Every Operating Scale",
+    copy: "Filter by family to compare portable units, generator protection, industrial oil purification, high-flow skids, and difficult-fluid systems.",
+    primary: "Ask for Configuration",
+    secondary: "View Case Studies"
+  }), /*#__PURE__*/React.createElement(Section, {
+    title: "Product Families"
+  }, /*#__PURE__*/React.createElement(FilterTabs, {
+    items: productFamilies,
+    active: active,
+    onChange: setActive
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
+  }, filtered.map(item => /*#__PURE__*/React.createElement(ProductCard, {
+    item: item,
+    key: item.model
+  })))), /*#__PURE__*/React.createElement(CTASection, null));
+}
+
+/* src/pages/CaseStudies.jsx */
+const industryFilters = Array.from(new Set(caseStudies.map(item => item.industry))).sort();
+const filters = ["All", ...industryFilters];
+function CaseStudiesPage() {
+  const queryString = window.location.protocol === "file:" ? window.location.hash.split("?")[1] || "" : window.location.search;
+  const initialIndustry = new URLSearchParams(queryString).get("industry");
+  const initialIndustryTitle = industries.find(item => item.slug === initialIndustry)?.title || "All";
+  const [active, setActive] = useState(initialIndustryTitle);
+  const filtered = useMemo(() => active === "All" ? caseStudies : caseStudies.filter(item => [item.industry, item.application, item.system].includes(active)), [active]);
+  return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(HeroSection, {
+    compact: true,
+    eyebrow: "Industries & Case Studies",
+    title: "Case Studies by Industry",
+    copy: "Browse proof points by operating environment, application, fluid type, and filtration system."
+  }), /*#__PURE__*/React.createElement(Section, {
+    title: "Industry and Case Study Library",
+    compact: true
+  }, /*#__PURE__*/React.createElement(FilterTabs, {
+    items: filters,
+    active: active,
+    onChange: setActive
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "mt-8"
+  }, active === "All" && filtered.length ? /*#__PURE__*/React.createElement(GroupedCaseStudies, {
+    cases: filtered
+  }) : filtered.length ? /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-5"
+  }, filtered.map(item => /*#__PURE__*/React.createElement(CaseStudyCard, {
+    item: item,
+    featured: true,
+    key: item.slug
+  }))) : /*#__PURE__*/React.createElement("div", {
+    className: "border border-line bg-white p-8"
+  }, /*#__PURE__*/React.createElement("h2", {
+    className: "text-2xl font-bold text-navy"
+  }, "Application references available on request"), /*#__PURE__*/React.createElement("p", {
+    className: "mt-3 text-slate-600"
+  }, "This industry does not have a public case study yet. Jingyuan can discuss comparable operating conditions during consultation.")))), /*#__PURE__*/React.createElement(CTASection, null));
+}
+function GroupedCaseStudies({
+  cases
+}) {
+  const groups = cases.reduce((acc, item) => {
+    acc[item.industry] = acc[item.industry] || [];
+    acc[item.industry].push(item);
+    return acc;
+  }, {});
+  return /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-12"
+  }, Object.entries(groups).sort(([a], [b]) => a.localeCompare(b)).map(([industry, items]) => /*#__PURE__*/React.createElement("section", {
+    key: industry
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "mb-5 flex items-end justify-between gap-4 border-b border-line pb-3"
+  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("p", {
+    className: "text-[11px] font-bold uppercase tracking-[0.18em] text-accent"
+  }, "Industry"), /*#__PURE__*/React.createElement("h2", {
+    className: "mt-1 text-xl font-bold text-navy md:text-2xl"
+  }, industry)), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs font-bold uppercase tracking-[0.12em] text-steel"
+  }, items.length, " cases")), /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-4 md:grid-cols-2 xl:grid-cols-3"
+  }, items.map(item => /*#__PURE__*/React.createElement(CaseStudyCard, {
+    item: item,
+    key: item.slug
+  }))))));
+}
+function CaseStudyDetail({
+  study
+}) {
+  if (!study) return null;
+  return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(HeroSection, {
+    compact: true,
+    eyebrow: "Case Study",
+    title: study.title,
+    copy: `${study.background} Application: ${study.application}. System: ${study.system}.`,
+    image: study.image,
+    primary: "Discuss Similar Application",
+    secondary: "View Products"
+  }), /*#__PURE__*/React.createElement(Section, {
+    title: "Customer Background"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-5 lg:grid-cols-3"
+  }, /*#__PURE__*/React.createElement("article", {
+    className: "border border-line bg-white p-6 lg:col-span-2"
+  }, /*#__PURE__*/React.createElement("h2", {
+    className: "text-xl font-bold text-navy"
+  }, "Challenge"), /*#__PURE__*/React.createElement("p", {
+    className: "mt-4 leading-7 text-slate-600"
+  }, study.challenge)), /*#__PURE__*/React.createElement("article", {
+    className: "border border-line bg-white p-6"
+  }, /*#__PURE__*/React.createElement("h2", {
+    className: "text-xl font-bold text-navy"
+  }, "System installed"), /*#__PURE__*/React.createElement("p", {
+    className: "mt-4 leading-7 text-slate-600"
+  }, study.system)))), /*#__PURE__*/React.createElement(Section, {
+    title: "Results Table",
+    className: "bg-white"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "overflow-x-auto border border-line"
+  }, /*#__PURE__*/React.createElement("table", {
+    className: "w-full min-w-[720px] border-collapse bg-white text-left text-sm"
+  }, /*#__PURE__*/React.createElement("thead", {
+    className: "bg-navy text-white"
+  }, /*#__PURE__*/React.createElement("tr", null, /*#__PURE__*/React.createElement("th", {
+    className: "p-4"
+  }, "Metric"), /*#__PURE__*/React.createElement("th", {
+    className: "p-4"
+  }, "Before"), /*#__PURE__*/React.createElement("th", {
+    className: "p-4"
+  }, "After"))), /*#__PURE__*/React.createElement("tbody", null, study.metrics.map(([metric, before, after]) => /*#__PURE__*/React.createElement("tr", {
+    className: "border-t border-line",
+    key: metric
+  }, /*#__PURE__*/React.createElement("td", {
+    className: "p-4 font-bold text-navy"
+  }, metric), /*#__PURE__*/React.createElement("td", {
+    className: "p-4 text-slate-600"
+  }, before), /*#__PURE__*/React.createElement("td", {
+    className: "p-4 text-slate-900"
+  }, after))))))), /*#__PURE__*/React.createElement(Section, {
+    title: "Business Impact"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-5 md:grid-cols-3"
+  }, study.metrics.slice(0, 3).map(([label, before, after]) => /*#__PURE__*/React.createElement(MetricBlock, {
+    key: label,
+    label: label,
+    value: after,
+    sub: before ? `Before: ${before}` : ""
+  }))), /*#__PURE__*/React.createElement("p", {
+    className: "mt-8 max-w-3xl leading-7 text-slate-700"
+  }, study.impact)), /*#__PURE__*/React.createElement(CTASection, null));
+}
+
+/* src/pages/Resources.jsx */
+function ResourcesPage() {
+  return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(HeroSection, {
+    compact: true,
+    eyebrow: "Resources",
+    title: "Technical Resources for Filtration Selection",
+    copy: "Practical guides for matching filtration technology to fluid type, contamination load, cleanliness target, and installation environment."
+  }), /*#__PURE__*/React.createElement(Section, {
+    title: "Article Library"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-5 md:grid-cols-2 lg:grid-cols-4"
+  }, resources.map(title => /*#__PURE__*/React.createElement("article", {
+    className: "border border-line bg-white p-6 transition hover:-translate-y-1 hover:shadow-industrial",
+    key: title
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "text-xs font-bold uppercase tracking-[0.16em] text-accent"
+  }, "Guide"), /*#__PURE__*/React.createElement("h2", {
+    className: "mt-3 text-xl font-bold text-navy"
+  }, title), /*#__PURE__*/React.createElement("p", {
+    className: "mt-4 text-sm leading-6 text-slate-600"
+  }, "A technical article placeholder ready for detailed Jingyuan application content, diagrams, and product recommendations."), /*#__PURE__*/React.createElement("a", {
+    className: "mt-6 inline-block text-sm font-bold text-accent",
+    href: "/contact"
+  }, "Request guide"))))), /*#__PURE__*/React.createElement(CTASection, null));
+}
+
+/* src/pages/About.jsx */
+function AboutPage() {
+  return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(HeroSection, {
+    compact: true,
+    eyebrow: "About Jingyuan",
+    title: "Industrial Filtration Equipment Built Around Long-Term Operation",
+    copy: "Jingyuan manufactures filtration systems for fuel, oil, field service, high-flow transfer, and difficult industrial fluids, with emphasis on regenerable membrane technology and application-specific configuration."
+  }), /*#__PURE__*/React.createElement(Section, {
+    title: "Engineering Focus"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-5 md:grid-cols-3"
+  }, ["Application-first selection", "Long-life cleanable filtration", "Industrial operating discipline"].map(item => /*#__PURE__*/React.createElement("article", {
+    className: "border border-line bg-white p-6",
+    key: item
+  }, /*#__PURE__*/React.createElement("h2", {
+    className: "text-xl font-bold text-navy"
+  }, item), /*#__PURE__*/React.createElement("p", {
+    className: "mt-4 leading-7 text-slate-600"
+  }, "Jingyuan connects filtration technology to operating cost, maintenance access, fluid behavior, contamination type, and uptime requirements."))))), /*#__PURE__*/React.createElement(CTASection, null));
+}
+
+/* src/pages/Contact.jsx */
+const fields = ["Name", "Company", "Email", "Phone", "Country/region", "Industry", "Fluid type", "Flow rate", "Contamination issue", "Current filtration method", "Required cleanliness target", "Operating temperature", "Viscosity"];
+function ContactPage() {
+  return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(HeroSection, {
+    compact: true,
+    eyebrow: "Technical Consultation",
+    title: "Submit Your Application Details",
+    copy: "Our team will recommend a filtration configuration based on your fluid, flow rate, contamination type, and operating environment.",
+    primary: "Send Application",
+    secondary: "Explore Products"
+  }), /*#__PURE__*/React.createElement(Section, {
+    title: "Application Form"
+  }, /*#__PURE__*/React.createElement("form", {
+    className: "grid gap-5 border border-line bg-white p-6 shadow-sm lg:grid-cols-2"
+  }, fields.map(field => /*#__PURE__*/React.createElement("label", {
+    className: "grid gap-2 text-sm font-bold text-navy",
+    key: field
+  }, field, /*#__PURE__*/React.createElement("input", {
+    className: "border border-line bg-fog px-4 py-3 font-normal text-slate-800 outline-none focus:border-accent",
+    placeholder: field
+  }))), /*#__PURE__*/React.createElement("label", {
+    className: "grid gap-2 text-sm font-bold text-navy"
+  }, "Desired installation type", /*#__PURE__*/React.createElement("select", {
+    className: "border border-line bg-fog px-4 py-3 font-normal text-slate-800 outline-none focus:border-accent"
+  }, /*#__PURE__*/React.createElement("option", null, "Mobile"), /*#__PURE__*/React.createElement("option", null, "Skid"), /*#__PURE__*/React.createElement("option", null, "Container"), /*#__PURE__*/React.createElement("option", null, "Inline"), /*#__PURE__*/React.createElement("option", null, "Custom"))), /*#__PURE__*/React.createElement("label", {
+    className: "grid gap-2 text-sm font-bold text-navy"
+  }, "Upload file", /*#__PURE__*/React.createElement("input", {
+    type: "file",
+    className: "border border-line bg-fog px-4 py-3 font-normal text-slate-800 outline-none focus:border-accent"
+  })), /*#__PURE__*/React.createElement("label", {
+    className: "grid gap-2 text-sm font-bold text-navy lg:col-span-2"
+  }, "Message", /*#__PURE__*/React.createElement("textarea", {
+    rows: "6",
+    className: "border border-line bg-fog px-4 py-3 font-normal text-slate-800 outline-none focus:border-accent",
+    placeholder: "Describe the process, contamination issue, operating schedule, and any required cleanliness target."
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "lg:col-span-2"
+  }, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    className: "bg-accent px-6 py-3 text-sm font-bold text-white hover:bg-cyan-700"
+  }, "Submit application details")))));
+}
+
+/* src/main.jsx */
+function App() {
+  const [path, setPath] = useState(getCurrentPath());
+  useEffect(() => {
+    const updatePath = () => setPath(getCurrentPath());
+    const onClick = event => {
+      if (window.location.protocol !== "file:") return;
+      const link = event.target.closest?.("a[href]");
+      const href = link?.getAttribute("href");
+      if (!href || !href.startsWith("/")) return;
+      event.preventDefault();
+      window.location.hash = href;
+      updatePath();
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    };
+    window.addEventListener("hashchange", updatePath);
+    document.addEventListener("click", onClick);
+    return () => {
+      window.removeEventListener("hashchange", updatePath);
+      document.removeEventListener("click", onClick);
+    };
+  }, []);
+  const page = resolvePage(path);
+  return /*#__PURE__*/React.createElement("div", {
+    className: "min-h-screen bg-fog"
+  }, /*#__PURE__*/React.createElement(Header, null), /*#__PURE__*/React.createElement("main", {
+    id: "main"
+  }, page), /*#__PURE__*/React.createElement(Footer, null));
+}
+function getCurrentPath() {
+  if (window.location.protocol === "file:") {
+    return (window.location.hash.replace(/^#/, "").split("?")[0] || "/").replace(/\/$/, "") || "/";
+  }
+  return window.location.pathname.replace(/\/$/, "") || "/";
+}
+function resolvePage(path) {
+  if (path === "/") return /*#__PURE__*/React.createElement(Home, null);
+  if (path === "/solutions") return /*#__PURE__*/React.createElement(SolutionsPage, null);
+  if (path.startsWith("/solutions/")) {
+    return /*#__PURE__*/React.createElement(SolutionDetail, {
+      solution: solutions.find(item => item.slug === path.split("/").pop())
+    });
+  }
+  if (path === "/industries") return /*#__PURE__*/React.createElement(IndustriesPage, null);
+  if (path.startsWith("/industries/")) {
+    return /*#__PURE__*/React.createElement(IndustryDetail, {
+      industry: industries.find(item => item.slug === path.split("/").pop())
+    });
+  }
+  if (path === "/technology" || path === "/technology-blog") return /*#__PURE__*/React.createElement(TechnologyPage, null);
+  if (path.startsWith("/technology/") || path.startsWith("/technology-blog/")) {
+    return /*#__PURE__*/React.createElement(TechnologyDetail, {
+      technology: technologies.find(item => item.slug === path.split("/").pop())
+    });
+  }
+  if (path === "/products") return /*#__PURE__*/React.createElement(ProductsPage, null);
+  if (path === "/case-studies") return /*#__PURE__*/React.createElement(CaseStudiesPage, null);
+  if (path.startsWith("/case-studies/")) {
+    return /*#__PURE__*/React.createElement(CaseStudyDetail, {
+      study: caseStudies.find(item => item.slug === path.split("/").pop())
+    });
+  }
+  if (path === "/resources") return /*#__PURE__*/React.createElement(ResourcesPage, null);
+  if (path === "/about") return /*#__PURE__*/React.createElement(AboutPage, null);
+  if (path === "/contact") return /*#__PURE__*/React.createElement(ContactPage, null);
+  return /*#__PURE__*/React.createElement(NotFound, null);
+}
+function NotFound() {
+  return /*#__PURE__*/React.createElement("section", {
+    className: "px-5 py-24 lg:px-8"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "mx-auto max-w-3xl border border-line bg-white p-8"
+  }, /*#__PURE__*/React.createElement("h1", {
+    className: "text-3xl font-bold text-navy"
+  }, "Page not found"), /*#__PURE__*/React.createElement("p", {
+    className: "mt-4 text-slate-600"
+  }, "The requested Jingyuan page is not available."), /*#__PURE__*/React.createElement("a", {
+    href: "/",
+    className: "mt-6 inline-block bg-navy px-5 py-3 text-sm font-bold text-white"
+  }, "Return home")));
+}
+ReactDOM.createRoot(document.getElementById("root")).render(/*#__PURE__*/React.createElement(App, null));
+</script>
+  </body>
+</html>
