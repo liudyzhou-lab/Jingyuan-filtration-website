@@ -1,0 +1,55 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f5f6f6;
+  color: #111111;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(255, 0, 0, 0.14);
+}
+
+.technical-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+.image-fallback {
+  background:
+    linear-gradient(135deg, rgba(8, 8, 8, 0.88), rgba(93, 102, 106, 0.72)),
+    repeating-linear-gradient(90deg, rgba(255,255,255,0.08) 0 1px, transparent 1px 18px),
+    linear-gradient(135deg, #263747, #6b7b8c);
+}
+
+.card-line {
+  position: relative;
+}
+
+.card-line::before {
+  background: linear-gradient(180deg, #ff0000, rgba(255, 0, 0, 0));
+  content: "";
+  height: 52px;
+  left: 0;
+  position: absolute;
+  top: 22px;
+  width: 3px;
+}
+
+.skip-link {
+  left: -999px;
+  position: absolute;
+  top: 10px;
+}
+
+.skip-link:focus {
+  background: white;
+  left: 10px;
+  padding: 10px;
+  z-index: 100;
+}
